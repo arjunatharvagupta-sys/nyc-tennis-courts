@@ -9,7 +9,7 @@ import { MapExperience } from "@/components/map-experience";
 export const metadata: Metadata = {
   title: "Court Map — every tennis court in NYC, one map",
   description:
-    "Interactive map of all 86 tennis venues in New York City. Click any court for surfaces, season access, amenities, subway stops, and directions.",
+    "Interactive map of all 84 tennis venues in New York City. Click any court for surfaces, season access, amenities, subway stops, and directions.",
 };
 
 // Prerendered at build time from data/courts.json (committed), so the site

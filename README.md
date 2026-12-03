@@ -1,6 +1,6 @@
 # 🎾 NYC Tennis — Every Tennis Court in New York City
 
-A comprehensive, data-driven directory of **671 tennis courts across 86 venues** in New York City — public parks courts, indoor tennis centers, and notable private clubs — with an interactive map, powerful filters, per-court detail pages, and a complete permit guide.
+A comprehensive, data-driven directory of **663 tennis courts across 84 venues** in New York City — public parks courts, indoor tennis centers, and notable private clubs — with an interactive map, powerful filters, per-court detail pages, and a complete permit guide.
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-black) ![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue) ![MapLibre](https://img.shields.io/badge/Map-MapLibre%20GL-green)
 
@@ -32,9 +32,9 @@ npm run build && npm start
 
 | Source | What it provides |
 |---|---|
-| [NYC Parks DPR Tennis feed](https://data.cityofnewyork.us/Recreation/Directory-of-Tennis-Courts/dies-sqgi) | 78 park venues: courts, surface, indoor/outdoor, accessibility, notes, coordinates |
+| [NYC Parks DPR Tennis feed](https://data.cityofnewyork.us/Recreation/Directory-of-Tennis-Courts/dies-sqgi) | 77 park venues: courts, surface, indoor/outdoor, accessibility, notes, coordinates |
 | [MTA Subway Stations](https://data.ny.gov/Transportation/MTA-Subway-Stations/39hk-dx4f) | 496 stations for nearest-subway computation |
-| Manual curation | 8 verified private clubs (USTA NTC, Sutton East, Manhattan Plaza, Roosevelt Island, New York TC, West Side TC, Vanderbilt, Yorkville) |
+| Manual curation | 7 verified private clubs (USTA NTC, Manhattan Plaza, Roosevelt Island, New York TC, West Side TC, Vanderbilt, Yorkville) |
 | `data/enrichments.json` | Deep per-venue detail for 15 marquee venues, verified from official sources |
 
 ```bash

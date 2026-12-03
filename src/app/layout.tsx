@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: "%s · NYC Tennis",
   },
   description:
-    "Comprehensive map of all 671 tennis courts across 86 venues in New York City — public parks courts, indoor centers, and private clubs. Click any court for surfaces, season access, amenities, and directions.",
+    "Comprehensive map of all 663 tennis courts across 84 venues in New York City — public parks courts, indoor centers, and private clubs. Click any court for surfaces, season access, amenities, and directions.",
   keywords: ["NYC tennis courts", "tennis permit NYC", "indoor tennis NYC", "public tennis courts"],
 };
 

@@ -8,7 +8,7 @@ import { BOROUGHS } from "@/lib/boroughs";
 export const metadata: Metadata = {
   title: "NYC Tennis — Every tennis court in New York City",
   description:
-    "All 671 tennis courts across 86 venues in the five boroughs — parks, indoor centers, and private clubs, on one beautiful map with surfaces, season access, and permit info.",
+    "All 663 tennis courts across 84 venues in the five boroughs — parks, indoor centers, and private clubs, on one beautiful map with surfaces, season access, and permit info.",
 };
 
 function HeroStats() {
