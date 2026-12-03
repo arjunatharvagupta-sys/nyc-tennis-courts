@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --paper: #faf7f2;
+  --paper-raised: #ffffff;
+  --ink: #14202e;
+  --ink-soft: #4b5766;
+  --line: #e6dfd2;
+  --court: #1e4e8c;
+  --court-bright: #3b82c4;
+  --clay: #c4552d;
+  --grass: #4a7c59;
+  --gold: #b98a2e;
+  --chalk: #f3efe8;
+}
+
+.dark {
+  --paper: #0c141f;
+  --paper-raised: #141f2e;
+  --ink: #ece7dd;
+  --ink-soft: #9aa6b4;
+  --line: #24334a;
+  --court: #6ea3e0;
+  --court-bright: #3b82c4;
+  --clay: #e07a4f;
+  --grass: #6fa582;
+  --gold: #d9b25f;
+  --chalk: #16212f;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-raised: var(--paper-raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-court: var(--court);
+  --color-court-bright: var(--court-bright);
+  --color-clay: var(--clay);
+  --color-grass: var(--grass);
+  --color-gold: var(--gold);
+  --color-chalk: var(--chalk);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-feature-settings: "tnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Court-surface colored chips */
+.chip {
+  @apply inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-medium;
+}
+.chip-hard {
+  color: var(--court);
+  border-color: color-mix(in srgb, var(--court) 35%, transparent);
+  background: color-mix(in srgb, var(--court) 10%, transparent);
+}
+.chip-clay {
+  color: var(--clay);
+  border-color: color-mix(in srgb, var(--clay) 35%, transparent);
+  background: color-mix(in srgb, var(--clay) 10%, transparent);
+}
+.chip-grass {
+  color: var(--grass);
+  border-color: color-mix(in srgb, var(--grass) 35%, transparent);
+  background: color-mix(in srgb, var(--grass) 10%, transparent);
+}
+.chip-neutral {
+  color: var(--ink-soft);
+  border-color: var(--line);
+  background: color-mix(in srgb, var(--ink-soft) 7%, transparent);
+}
+
+/* Subtle court-line texture for hero panels */
+.court-lines {
+  background-image: linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--clay) 30%, transparent);
+}
+
+/* MapLibre popup theming */
+.maplibregl-popup-content {
+  background: var(--paper-raised) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line);
+  border-radius: 12px !important;
+  padding: 10px 12px !important;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18) !important;
+  font-family: var(--font-sans) !important;
+}
+.maplibregl-popup-tip {
+  border-top-color: var(--paper-raised) !important;
+  border-bottom-color: var(--paper-raised) !important;
+}
+.maplibregl-ctrl-group {
+  background: var(--paper-raised) !important;
+}

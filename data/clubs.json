@@ -1,0 +1,243 @@
+[
+  {
+    "id": "club-usta-bjktc",
+    "name": "USTA Billie Jean King National Tennis Center",
+    "borough": "Queens",
+    "location": "Flushing Meadows Corona Park, Flushing, NY 11368",
+    "phone": "(718) 760-6200",
+    "courts": 30,
+    "courtsNote": "22 outdoor + 12 indoor + 4 stadium courts (some overlap in counts)",
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": true,
+    "lat": 40.7495765,
+    "lon": -73.8465422,
+    "geoSource": "osm",
+    "notes": "Home of the US Open, open to the public year-round. 22 outdoor courts, 12 indoor courts, and four stadium courts. Field courts can be booked by the hour; indoor courts bookable year-round. No NYC Parks permit required.",
+    "access": "pay-per-hour / membership",
+    "website": "https://www.ntc.usta.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "Mets-Willets Point",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 566
+      },
+      {
+        "name": "111 St",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 778
+      }
+    ]
+  },
+  {
+    "id": "club-manhattan-plaza",
+    "name": "Manhattan Plaza Racquet Club",
+    "borough": "Manhattan",
+    "location": "450 West 43rd St, New York, NY 10036",
+    "phone": "(212) 594-0554",
+    "courts": 5,
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": true,
+    "lat": 40.7592,
+    "lon": -73.9928,
+    "notes": "Five indoor, year-round, temperature-controlled hard courts in the heart of Midtown. An Advantage Tennis Clubs location serving the community for 40+ years, with a strong junior development program.",
+    "access": "membership & open court time",
+    "website": "https://www.advantagetennisclubs.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "42 St-Port Authority Bus Terminal",
+        "routes": [
+          "A",
+          "C",
+          "E"
+        ],
+        "borough": "M",
+        "distanceM": 333
+      },
+      {
+        "name": "Times Sq-42 St",
+        "routes": [
+          "7"
+        ],
+        "borough": "M",
+        "distanceM": 597
+      }
+    ]
+  },
+  {
+    "id": "club-roosevelt-island",
+    "name": "Roosevelt Island Racquet Club",
+    "borough": "Queens",
+    "location": "261 Main St, Roosevelt Island, NY 10044",
+    "phone": "(212) 935-0250",
+    "courts": 12,
+    "indoorOutdoor": "indoor",
+    "surface": "clay",
+    "accessible": true,
+    "lat": 40.756841,
+    "lon": -73.9547461,
+    "geoSource": "osm",
+    "notes": "Twelve indoor, year-round, temperature-controlled Har-Tru clay courts on Roosevelt Island's Main Street — \"NYC's tennis oasis\" since 1992. Members and hourly guests welcome; reachable via the Roosevelt Island tram or the F train.",
+    "access": "membership & open court time",
+    "website": "https://www.advantagetennisclubs.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "Roosevelt Island",
+        "routes": [
+          "M"
+        ],
+        "borough": "M",
+        "distanceM": 285
+      },
+      {
+        "name": "21 St-Queensbridge",
+        "routes": [
+          "M"
+        ],
+        "borough": "Q",
+        "distanceM": 1045
+      }
+    ]
+  },
+  {
+    "id": "club-new-york-tennis",
+    "name": "New York Tennis Club",
+    "borough": "Bronx",
+    "location": "3081 Harding Ave, Bronx, NY 10465",
+    "phone": "(718) 239-7919",
+    "courts": 6,
+    "indoorOutdoor": "indoor",
+    "surface": "clay",
+    "accessible": false,
+    "lat": 40.8285,
+    "lon": -73.8251,
+    "notes": "New York's oldest tennis club (est. 1885), a quiet gem in Throggs Neck with six indoor, temperature-controlled Har-Tru clay courts. Membership-based with guest privileges.",
+    "access": "membership & guests",
+    "website": "https://www.advantagetennisclubs.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "Middletown Rd",
+        "routes": [
+          "6"
+        ],
+        "borough": "Bx",
+        "distanceM": 1952
+      },
+      {
+        "name": "Westchester Sq-E Tremont Av",
+        "routes": [
+          "6"
+        ],
+        "borough": "Bx",
+        "distanceM": 1965
+      }
+    ]
+  },
+  {
+    "id": "club-west-side",
+    "name": "The West Side Tennis Club",
+    "borough": "Queens",
+    "location": "1 Tennis Pl, Forest Hills, Queens, NY 11375",
+    "phone": "(718) 268-2300",
+    "courts": 38,
+    "indoorOutdoor": "outdoor",
+    "surface": "mixed",
+    "accessible": false,
+    "lat": 40.7197,
+    "lon": -73.8444,
+    "notes": "Historic home of the US Open (1915–1977) and its 1923 stadium. 38 courts across grass, clay, and hard — one of the only clubs in the country with all three surfaces. Membership-based with guest and event access.",
+    "access": "membership & guests",
+    "website": "https://www.foresthillstennis.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "Forest Hills-71 Av",
+        "routes": [
+          "E",
+          "F",
+          "M",
+          "R"
+        ],
+        "borough": "Q",
+        "distanceM": 222
+      },
+      {
+        "name": "75 Av",
+        "routes": [
+          "E",
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 615
+      }
+    ]
+  },
+  {
+    "id": "club-vanderbilt",
+    "name": "Vanderbilt Tennis Club at Grand Central",
+    "borough": "Manhattan",
+    "location": "Grand Central Terminal, 4th Floor, 89 E 42nd St, New York, NY 10017",
+    "phone": "(212) 883-5805",
+    "courts": 1,
+    "courtsNote": "1 full court + 2 automated practice courts",
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": true,
+    "lat": 40.7527,
+    "lon": -73.9772,
+    "notes": "A regulation hard court hidden in plain sight on the 4th floor above the Main Concourse, plus two automated practice courts. Open to the public 6 a.m.–2 a.m. — arguably the most storied address in NYC tennis real estate.",
+    "access": "open to public (pay per hour)",
+    "website": "https://vanderbilttennisclub.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "Grand Central-42 St",
+        "routes": [
+          "4",
+          "5",
+          "6"
+        ],
+        "borough": "M",
+        "distanceM": 107
+      }
+    ]
+  },
+  {
+    "id": "club-yorkville",
+    "name": "Yorkville Tennis Club",
+    "borough": "Manhattan",
+    "location": "307 East 94th St, New York, NY 10128",
+    "phone": "(212) 427-6990",
+    "courts": 2,
+    "indoorOutdoor": "indoor",
+    "surface": "clay",
+    "accessible": false,
+    "lat": 40.7838,
+    "lon": -73.9503,
+    "notes": "Boutique two-court indoor red-clay club on the Upper East Side, sister club to Sutton East and Vanderbilt. No membership required for hourly court time, lessons, and clinics.",
+    "access": "open to public (pay per hour)",
+    "website": "https://www.yorkvilletennisclub.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "96 St",
+        "routes": [
+          "6"
+        ],
+        "borough": "M",
+        "distanceM": 218
+      }
+    ]
+  }
+]

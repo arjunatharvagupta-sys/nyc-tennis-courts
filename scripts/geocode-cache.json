@@ -1,0 +1,37 @@
+{
+  "Bruckner Blvd. and Middletown Rd., Bronx, New York": null,
+  "E. 145 St. and St. Ann's Ave., Bronx, New York": null,
+  "Stadium - W. 242nd St. and Broadway, Bronx, New York": null,
+  "Woodlawn, W. 233rd St. & Jerome Ave., Bronx, New York": null,
+  "1 Orchard Beach Road, Bronx, New York": {
+    "lat": 40.8715847,
+    "lon": -73.8056415
+  },
+  "9000 Bay Parkway, Brooklyn, NY 11214, Brooklyn, New York": null,
+  "Ave. S & E.14th St., Brooklyn, New York": null,
+  "7th Ave. & 75th St., Brooklyn, New York": {
+    "lat": 40.6270761,
+    "lon": -74.0188226
+  },
+  "93d St. near West Drive, Manhattan, New York": null,
+  "Riverside Drive and W. 96th St., Manhattan, New York": null,
+  "Riverside Drive and W. 119th St., Manhattan, New York": null,
+  "149th St. & 25th Ave., Queens, New York": null,
+  "Rose & Oak Aves., Queens, New York": null,
+  "Flushing Meadows Corona Park, Queens, New York": {
+    "lat": 40.7405689,
+    "lon": -73.8428304
+  },
+  "Fresh Meadows 196-00 Union Turnpike, Queens, New York": null,
+  "501 Brielle Avenue, Staten Island": {
+    "lat": 40.5917809,
+    "lon": -74.1392614
+  },
+  "Gateway Center Boulevard (Exterior Street) and East 150th Street, Bronx, New York": null,
+  "Between 45th and 46th Street at 30th Road, Queens, New York": null,
+  "East River Greenway (South Side of FDR Dr. at Gouverneur St.), Manhattan, New York": null,
+  "W. 136 St., Manhattan, New York": {
+    "lat": 40.7579554,
+    "lon": -73.9855319
+  }
+}

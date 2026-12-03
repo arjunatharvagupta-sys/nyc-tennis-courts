@@ -1,0 +1,3347 @@
+[
+  {
+    "id": "cary-leeds-tennis-center-at-crotona-park-x010",
+    "propId": "X010",
+    "name": "Cary Leeds Tennis Center at Crotona Park",
+    "borough": "Bronx",
+    "location": "E. 173d St. and Crotona Ave.",
+    "phone": "(718) 247-7420",
+    "courts": 22,
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": "Lessons are offered. During the indoor season (The day after Columbus Day – April 27), there are 10 outdoor courts available, and 10 courts are bubbled and can be rented for a fee. During the outdoor season, there are 15 courts available to Parks tennis permit holders. For booking courts and program information please call or visit Cary Leeds Tennis Center's (http://www.nyjtl.org/caryleeds/) website for more information.",
+    "lat": 40.8394,
+    "lon": -73.8951,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "174 St",
+        "routes": [
+          "2",
+          "5"
+        ],
+        "borough": "Bx",
+        "distanceM": 663
+      },
+      {
+        "name": "Freeman St",
+        "routes": [
+          "2",
+          "5"
+        ],
+        "borough": "Bx",
+        "distanceM": 1081
+      }
+    ],
+    "slug": "cary-leeds-tennis-center-at-crotona-park-x010",
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 22,
+        "detail": "12 outdoor + 10 under the bubble"
+      }
+    ],
+    "season": {
+      "summary": "NYJTL's flagship public center: 22 courts — 10 bubbled for winter play (rental/programs); 15 outdoor courts for permit holders in season.",
+      "periods": [
+        {
+          "label": "Indoor season",
+          "indoor": 10,
+          "note": "Bubble; rental and programs"
+        },
+        {
+          "label": "Outdoor season",
+          "outdoor": 15,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "NYJTL"
+    },
+    "features": [
+      "NYJTL flagship public tennis center",
+      "Lessons and community programs",
+      "Stadium seating court"
+    ],
+    "detailSourceUrl": "https://www.nyjtl.org/caryleeds/"
+  },
+  {
+    "id": "haffen-park-x196",
+    "propId": "X196",
+    "name": "Haffen Park",
+    "borough": "Bronx",
+    "location": "Hammersley, Ely, and Gunther Aves.",
+    "phone": "(718) 379-8347",
+    "courts": 6,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.874,
+    "lon": -73.84,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Baychester Av",
+        "routes": [
+          "5"
+        ],
+        "borough": "Bx",
+        "distanceM": 532
+      },
+      {
+        "name": "Gun Hill Rd",
+        "routes": [
+          "5"
+        ],
+        "borough": "Bx",
+        "distanceM": 732
+      }
+    ],
+    "slug": "haffen-park-x196"
+  },
+  {
+    "id": "pelham-bay-park-x039",
+    "propId": "X039",
+    "name": "Pelham Bay Park",
+    "borough": "Bronx",
+    "location": "Bruckner Blvd. and Middletown Rd.",
+    "phone": "(718) 885-3442",
+    "courts": 10,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.853,
+    "lon": -73.82,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Pelham Bay Park",
+        "routes": [
+          "6"
+        ],
+        "borough": "Bx",
+        "distanceM": 686
+      },
+      {
+        "name": "Buhre Av",
+        "routes": [
+          "6"
+        ],
+        "borough": "Bx",
+        "distanceM": 1262
+      }
+    ],
+    "slug": "pelham-bay-park-x039"
+  },
+  {
+    "id": "seton-park-x201",
+    "propId": "X201",
+    "name": "Seton Park",
+    "borough": "Bronx",
+    "location": "W. 232nd to 235th St., Palisade and Independence Aves.",
+    "phone": "(718) 601-6044",
+    "courts": 6,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.8853,
+    "lon": -73.9164,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "231 St",
+        "routes": [
+          "1"
+        ],
+        "borough": "Bx",
+        "distanceM": 1208
+      },
+      {
+        "name": "238 St",
+        "routes": [
+          "1"
+        ],
+        "borough": "Bx",
+        "distanceM": 1307
+      }
+    ],
+    "slug": "seton-park-x201"
+  },
+  {
+    "id": "st-james-park-x044",
+    "propId": "X044",
+    "name": "St. James Park",
+    "borough": "Bronx",
+    "location": "Jerome Ave. and E. 193d St.",
+    "phone": "(718) 822-4271",
+    "courts": 4,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.8656,
+    "lon": -73.8972,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Kingsbridge Rd",
+        "routes": [
+          "4"
+        ],
+        "borough": "Bx",
+        "distanceM": 240
+      }
+    ],
+    "slug": "st-james-park-x044"
+  },
+  {
+    "id": "st-mary-s-park-x045",
+    "propId": "X045",
+    "name": "St. Mary's Park",
+    "borough": "Bronx",
+    "location": "E. 145 St. and St. Ann's Ave.",
+    "phone": "(718) 402-5161",
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.8131,
+    "lon": -73.9218,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "3 Av-138 St",
+        "routes": [
+          "6"
+        ],
+        "borough": "Bx",
+        "distanceM": 467
+      },
+      {
+        "name": "3 Av-149 St",
+        "routes": [
+          "2",
+          "5"
+        ],
+        "borough": "Bx",
+        "distanceM": 477
+      }
+    ],
+    "slug": "st-mary-s-park-x045"
+  },
+  {
+    "id": "van-cortlandt-park-x092-242",
+    "propId": "X092",
+    "name": "Van Cortlandt Park",
+    "borough": "Bronx",
+    "location": "Stadium - W. 242nd St. and Broadway",
+    "phone": "(718) 549-6494",
+    "courts": 10,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.8892,
+    "lon": -73.8987,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Van Cortlandt Park-242 St",
+        "routes": [
+          "1"
+        ],
+        "borough": "Bx",
+        "distanceM": 11
+      },
+      {
+        "name": "238 St",
+        "routes": [
+          "1"
+        ],
+        "borough": "Bx",
+        "distanceM": 536
+      }
+    ],
+    "slug": "van-cortlandt-park-x092-242"
+  },
+  {
+    "id": "van-cortlandt-park-x092-233",
+    "propId": "X092",
+    "name": "Van Cortlandt Park",
+    "borough": "Bronx",
+    "location": "Woodlawn, W. 233rd St. & Jerome Ave.",
+    "phone": "(718) 549-6494",
+    "courts": 8,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.8838,
+    "lon": -73.8801,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Woodlawn",
+        "routes": [
+          "4"
+        ],
+        "borough": "Bx",
+        "distanceM": 273
+      },
+      {
+        "name": "Mosholu Pkwy",
+        "routes": [
+          "4"
+        ],
+        "borough": "Bx",
+        "distanceM": 591
+      }
+    ],
+    "slug": "van-cortlandt-park-x092-233"
+  },
+  {
+    "id": "williamsbridge-oval-x104",
+    "propId": "X104",
+    "name": "Williamsbridge Oval",
+    "borough": "Bronx",
+    "location": "E. 208th St. and Bainbridge Ave.",
+    "phone": "(718) 654-1851",
+    "courts": 8,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.8782,
+    "lon": -73.8777,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Norwood-205 St",
+        "routes": [
+          "D"
+        ],
+        "borough": "Bx",
+        "distanceM": 389
+      },
+      {
+        "name": "Mosholu Pkwy",
+        "routes": [
+          "4"
+        ],
+        "borough": "Bx",
+        "distanceM": 610
+      }
+    ],
+    "slug": "williamsbridge-oval-x104"
+  },
+  {
+    "id": "orchard-beach-x039",
+    "propId": "X039",
+    "name": "Orchard Beach",
+    "borough": "Bronx",
+    "location": "1 Orchard Beach Road",
+    "phone": "(718) 885-3247",
+    "courts": 4,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.8715847,
+    "lon": -73.8056415,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Eastchester-Dyre Av",
+        "routes": [
+          "5"
+        ],
+        "borough": "Bx",
+        "distanceM": 2818
+      },
+      {
+        "name": "Pelham Bay Park",
+        "routes": [
+          "6"
+        ],
+        "borough": "Bx",
+        "distanceM": 2845
+      }
+    ],
+    "slug": "orchard-beach-x039"
+  },
+  {
+    "id": "bensonhurst-park-b007",
+    "propId": "B007",
+    "name": "Bensonhurst Park",
+    "borough": "Brooklyn",
+    "location": "9000 Bay Parkway, Brooklyn, NY 11214",
+    "phone": "(718) 866-1031",
+    "courts": 7,
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Note: Lessons are offered. All 7 courts are bubbled during the indoor season (Approximately, the day after Columbus Day through the last Friday in April) and may be rented for a fee. During the outdoor season, there are 6 courts available to Parks tennis permit holders. For bookings or for more information about tennis at Bensonhurst Park, please visit Matchpoint NYC (https://matchpoint.nyc/our-clubs/bensonhurst/).",
+    "lat": 40.6009,
+    "lon": -73.9946,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Bay Pkwy",
+        "routes": [
+          "D"
+        ],
+        "borough": "Bk",
+        "distanceM": 131
+      },
+      {
+        "name": "20 Av",
+        "routes": [
+          "D"
+        ],
+        "borough": "Bk",
+        "distanceM": 506
+      }
+    ],
+    "slug": "bensonhurst-park-b007"
+  },
+  {
+    "id": "decatur-playground-b215",
+    "propId": "B215",
+    "name": "Decatur Playground",
+    "borough": "Brooklyn",
+    "location": "Decatur bet. Summer and Lewis Aves.",
+    "phone": "(718) 493-7612",
+    "courts": 1,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6814,
+    "lon": -73.9363,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Kingston-Throop Avs",
+        "routes": [
+          "C"
+        ],
+        "borough": "Bk",
+        "distanceM": 418
+      },
+      {
+        "name": "Utica Av",
+        "routes": [
+          "A",
+          "C"
+        ],
+        "borough": "Bk",
+        "distanceM": 521
+      }
+    ],
+    "slug": "decatur-playground-b215"
+  },
+  {
+    "id": "lucille-ferrier-tennis-courts-dyker-beach-park-b028",
+    "propId": "B028",
+    "name": "Lucille Ferrier Tennis Courts (Dyker Beach Park)",
+    "borough": "Brooklyn",
+    "location": "Cropsey Avenue, Bay 8th Street and Poly Place",
+    "phone": "(718) 259-4016",
+    "courts": 9,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.6063,
+    "lon": -74.0166,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "18 Av",
+        "routes": [
+          "D"
+        ],
+        "borough": "Bk",
+        "distanceM": 1268
+      },
+      {
+        "name": "20 Av",
+        "routes": [
+          "D"
+        ],
+        "borough": "Bk",
+        "distanceM": 1568
+      }
+    ],
+    "slug": "lucille-ferrier-tennis-courts-dyker-beach-park-b028"
+  },
+  {
+    "id": "ft-greene-park-b032",
+    "propId": "B032",
+    "name": "Ft. Greene Park",
+    "borough": "Brooklyn",
+    "location": "DeKalb & S. Portland Aves.",
+    "phone": "(718) 722-3218",
+    "courts": 6,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.6906,
+    "lon": -73.9757,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Fulton St",
+        "routes": [
+          "G"
+        ],
+        "borough": "Bk",
+        "distanceM": 388
+      },
+      {
+        "name": "Nevins St",
+        "routes": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "borough": "Bk",
+        "distanceM": 481
+      }
+    ],
+    "slug": "ft-greene-park-b032"
+  },
+  {
+    "id": "friends-field-b372",
+    "propId": "B372",
+    "name": "Friends Field",
+    "borough": "Brooklyn",
+    "location": "Ave. L & East 4th St.",
+    "phone": "(718) 965-6502",
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.6184,
+    "lon": -73.9722,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Bay Pkwy",
+        "routes": [
+          "F"
+        ],
+        "borough": "Bk",
+        "distanceM": 369
+      },
+      {
+        "name": "Avenue N",
+        "routes": [
+          "F"
+        ],
+        "borough": "Bk",
+        "distanceM": 400
+      }
+    ],
+    "slug": "friends-field-b372"
+  },
+  {
+    "id": "jackie-robinson-b294",
+    "propId": "B294",
+    "name": "Jackie Robinson",
+    "borough": "Brooklyn",
+    "location": "Malcolm X. Blvd. & Chauncey St.",
+    "phone": "(718) 622-0025",
+    "courts": 4,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6803,
+    "lon": -73.9278,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Utica Av",
+        "routes": [
+          "A",
+          "C"
+        ],
+        "borough": "Bk",
+        "distanceM": 268
+      },
+      {
+        "name": "Ralph Av",
+        "routes": [
+          "C"
+        ],
+        "borough": "Bk",
+        "distanceM": 614
+      }
+    ],
+    "slug": "jackie-robinson-b294"
+  },
+  {
+    "id": "j-j-carty-b210w",
+    "propId": "B210W",
+    "name": "J.J. Carty",
+    "borough": "Brooklyn",
+    "location": "95 Street & Fort Hamilton Pkwy.",
+    "phone": "(718) 439-4296",
+    "courts": 10,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6115,
+    "lon": -74.0316,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Bay Ridge-95 St",
+        "routes": [
+          "R"
+        ],
+        "borough": "Bk",
+        "distanceM": 573
+      },
+      {
+        "name": "86 St",
+        "routes": [
+          "R"
+        ],
+        "borough": "Bk",
+        "distanceM": 1273
+      }
+    ],
+    "slug": "j-j-carty-b210w"
+  },
+  {
+    "id": "joseph-t-mcguire-park-b166d",
+    "propId": "B166D",
+    "name": "Joseph T. McGuire Park",
+    "borough": "Brooklyn",
+    "location": "Avenue W and Bergen",
+    "phone": null,
+    "courts": 3,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.62,
+    "lon": -73.8987,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Canarsie-Rockaway Pkwy",
+        "routes": [
+          "L"
+        ],
+        "borough": "Bk",
+        "distanceM": 2976
+      },
+      {
+        "name": "East 105 St",
+        "routes": [
+          "L"
+        ],
+        "borough": "Bk",
+        "distanceM": 3400
+      }
+    ],
+    "slug": "joseph-t-mcguire-park-b166d"
+  },
+  {
+    "id": "kaiser-playground-b129",
+    "propId": "B129",
+    "name": "Kaiser Playground",
+    "borough": "Brooklyn",
+    "location": "Neptune Ave. & W. 25th St.",
+    "phone": "(718) 946-1357",
+    "courts": 12,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": "Lessons Offered",
+    "lat": 40.5785,
+    "lon": -73.9946,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Coney Island-Stillwell Av",
+        "routes": [
+          "D",
+          "F",
+          "N",
+          "Q"
+        ],
+        "borough": "Bk",
+        "distanceM": 1135
+      },
+      {
+        "name": "Bay 50 St",
+        "routes": [
+          "D"
+        ],
+        "borough": "Bk",
+        "distanceM": 1469
+      }
+    ],
+    "slug": "kaiser-playground-b129"
+  },
+  {
+    "id": "kelly-playground-b157",
+    "propId": "B157",
+    "name": "Kelly Playground",
+    "borough": "Brooklyn",
+    "location": "Ave. S & E.14th St.",
+    "phone": "(718) 946-5913",
+    "courts": 7,
+    "indoorOutdoor": "outdoor",
+    "surface": null,
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.6085,
+    "lon": -73.9577,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Kings Hwy",
+        "routes": [
+          "B",
+          "Q"
+        ],
+        "borough": "Bk",
+        "distanceM": 19
+      },
+      {
+        "name": "Avenue M",
+        "routes": [
+          "Q"
+        ],
+        "borough": "Bk",
+        "distanceM": 1024
+      }
+    ],
+    "slug": "kelly-playground-b157"
+  },
+  {
+    "id": "leif-ericson-park-b052",
+    "propId": "B052",
+    "name": "Leif Ericson Park",
+    "borough": "Brooklyn",
+    "location": "8th Ave. & 66th St.",
+    "phone": "(718) 259-4016",
+    "courts": 9,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.6319,
+    "lon": -74.0137,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "8 Av",
+        "routes": [
+          "N"
+        ],
+        "borough": "Bk",
+        "distanceM": 390
+      },
+      {
+        "name": "Fort Hamilton Pkwy",
+        "routes": [
+          "N"
+        ],
+        "borough": "Bk",
+        "distanceM": 707
+      }
+    ],
+    "slug": "leif-ericson-park-b052"
+  },
+  {
+    "id": "lincoln-terrace-park-b054",
+    "propId": "B054",
+    "name": "Lincoln Terrace Park",
+    "borough": "Brooklyn",
+    "location": "Buffalo & Rochester Aves.",
+    "phone": "(718) 804-7077",
+    "courts": 11,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.6665,
+    "lon": -73.9255,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Sutter Av-Rutland Rd",
+        "routes": [
+          "3"
+        ],
+        "borough": "Bk",
+        "distanceM": 314
+      },
+      {
+        "name": "Crown Hts-Utica Av",
+        "routes": [
+          "3",
+          "4"
+        ],
+        "borough": "Bk",
+        "distanceM": 682
+      }
+    ],
+    "slug": "lincoln-terrace-park-b054"
+  },
+  {
+    "id": "linden-playground-b214",
+    "propId": "B214",
+    "name": "Linden Playground",
+    "borough": "Brooklyn",
+    "location": "Linden Blvd. & Vermont St.",
+    "phone": "(718) 927-2059",
+    "courts": 5,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6584,
+    "lon": -73.887,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Van Siclen Av",
+        "routes": [
+          "3"
+        ],
+        "borough": "Bk",
+        "distanceM": 809
+      },
+      {
+        "name": "New Lots Av",
+        "routes": [
+          "3"
+        ],
+        "borough": "Bk",
+        "distanceM": 905
+      }
+    ],
+    "slug": "linden-playground-b214"
+  },
+  {
+    "id": "manhattan-beach-b251",
+    "propId": "B251",
+    "name": "Manhattan Beach",
+    "borough": "Brooklyn",
+    "location": "Oriental Blvd.",
+    "phone": "(718) 646-5913",
+    "courts": 6,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": "Lessons Offered",
+    "lat": 40.5777,
+    "lon": -73.9399,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Sheepshead Bay",
+        "routes": [
+          "B",
+          "Q"
+        ],
+        "borough": "Bk",
+        "distanceM": 1579
+      },
+      {
+        "name": "Brighton Beach",
+        "routes": [
+          "B",
+          "Q"
+        ],
+        "borough": "Bk",
+        "distanceM": 1814
+      }
+    ],
+    "slug": "manhattan-beach-b251"
+  },
+  {
+    "id": "marine-park-b057",
+    "propId": "B057",
+    "name": "Marine Park",
+    "borough": "Brooklyn",
+    "location": "Fillmore Ave. & Stuart St.",
+    "phone": "(718) 376-1675",
+    "courts": 15,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": "Lessons Offered",
+    "lat": 40.6079,
+    "lon": -73.935,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Kings Hwy",
+        "routes": [
+          "B",
+          "Q"
+        ],
+        "borough": "Bk",
+        "distanceM": 1921
+      },
+      {
+        "name": "Avenue U",
+        "routes": [
+          "Q"
+        ],
+        "borough": "Bk",
+        "distanceM": 2009
+      }
+    ],
+    "slug": "marine-park-b057"
+  },
+  {
+    "id": "mccarren-tennis-center-b058",
+    "propId": "B058",
+    "name": "McCarren Tennis Center",
+    "borough": "Brooklyn",
+    "location": "North 13th Street Between Berry Street and Bedford Avenue",
+    "phone": "(347) 873-9698",
+    "courts": 7,
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons are offered. All 7 courts are bubbled during the indoor season (the day after Columbus Day-April 27) and may be rented for a fee. During the outdoor season, there are 6 courts available to Parks tennis permit holders. For bookings or for more information about tennis at McCarren Park, please visit McCarren Tennis Center (https://www.mccarrentennisnyc.com/).",
+    "lat": 40.7218,
+    "lon": -73.9547,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Nassau Av",
+        "routes": [
+          "G"
+        ],
+        "borough": "Bk",
+        "distanceM": 427
+      },
+      {
+        "name": "Bedford Av",
+        "routes": [
+          "L"
+        ],
+        "borough": "Bk",
+        "distanceM": 532
+      }
+    ],
+    "slug": "mccarren-tennis-center-b058",
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 7,
+        "detail": "All 7 bubbled during the indoor season"
+      }
+    ],
+    "season": {
+      "summary": "Dual-mode city center: all 7 hard courts play under a bubble from the day after Columbus Day to April 27 (hourly rental, no permit); 6 open-air permit courts the rest of the year.",
+      "periods": [
+        {
+          "label": "Indoor season (day after Columbus Day – Apr 27)",
+          "indoor": 7,
+          "note": "Bubble; hourly rental"
+        },
+        {
+          "label": "Outdoor season (Apr 28 – Nov)",
+          "outdoor": 6,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "NYJTL"
+    },
+    "features": [
+      "Lessons and programs via NYJTL"
+    ],
+    "detailSourceUrl": "https://www.mccarrentennisnyc.com/"
+  },
+  {
+    "id": "mcdonald-avenue-playground-b244",
+    "propId": "B244",
+    "name": "McDonald Avenue Playground",
+    "borough": "Brooklyn",
+    "location": "McDonald Ave. & Ave. S",
+    "phone": "(718) 946-1373",
+    "courts": 7,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6,
+    "lon": -73.9722,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Kings Hwy",
+        "routes": [
+          "F"
+        ],
+        "borough": "Bk",
+        "distanceM": 358
+      },
+      {
+        "name": "Avenue U",
+        "routes": [
+          "F"
+        ],
+        "borough": "Bk",
+        "distanceM": 449
+      }
+    ],
+    "slug": "mcdonald-avenue-playground-b244"
+  },
+  {
+    "id": "mckinley-park-b060",
+    "propId": "B060",
+    "name": "McKinley Park",
+    "borough": "Brooklyn",
+    "location": "7th Ave. & 75th St.",
+    "phone": "(718) 259-4016",
+    "courts": 8,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": "Lessons Offered",
+    "lat": 40.6270761,
+    "lon": -74.0188226,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "77 St",
+        "routes": [
+          "R"
+        ],
+        "borough": "Bk",
+        "distanceM": 637
+      },
+      {
+        "name": "86 St",
+        "routes": [
+          "R"
+        ],
+        "borough": "Bk",
+        "distanceM": 944
+      }
+    ],
+    "slug": "mckinley-park-b060"
+  },
+  {
+    "id": "one-van-voorhees-park-b050",
+    "propId": "B050",
+    "name": "One Van Voorhees Park",
+    "borough": "Brooklyn",
+    "location": "Pacific, Congress and Hicks Streets",
+    "phone": "(718) 722-3213",
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6898,
+    "lon": -74.0001,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Court St",
+        "routes": [
+          "R"
+        ],
+        "borough": "Bk",
+        "distanceM": 849
+      },
+      {
+        "name": "Bergen St",
+        "routes": [
+          "F",
+          "G"
+        ],
+        "borough": "Bk",
+        "distanceM": 879
+      }
+    ],
+    "slug": "one-van-voorhees-park-b050"
+  },
+  {
+    "id": "prospect-park-tennis-center-b073",
+    "propId": "B073",
+    "name": "Prospect Park Tennis Center",
+    "borough": "Brooklyn",
+    "location": "Parkside Ave at the Parade Ground",
+    "phone": "(718) 436-2500",
+    "courts": 11,
+    "indoorOutdoor": "indoor",
+    "surface": "clay",
+    "accessible": false,
+    "notes": "Lessons are available. During the indoor season (October 23-May 6), there are 11 bubbled courts that may be rented for a fee. During the outdoor season, 8 courts are available to Parks tennis permit holders. For more information, visit the Prospect Park Alliance tennis page (https://www.prospectpark.org/visit-the-park/places-to-go/tennis-center/).",
+    "lat": 40.6513,
+    "lon": -73.97,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Fort Hamilton Pkwy",
+        "routes": [
+          "F",
+          "G"
+        ],
+        "borough": "Bk",
+        "distanceM": 491
+      },
+      {
+        "name": "Church Av",
+        "routes": [
+          "B",
+          "Q"
+        ],
+        "borough": "Bk",
+        "distanceM": 598
+      }
+    ],
+    "slug": "prospect-park-tennis-center-b073",
+    "surfaceBreakdown": [
+      {
+        "surface": "clay",
+        "count": 11,
+        "detail": "Har-Tru"
+      }
+    ],
+    "season": {
+      "summary": "11 Har-Tru clay courts — all 11 bubble Oct 23–May 6 (hourly rental, no permit); 8 open-air permit courts in season.",
+      "periods": [
+        {
+          "label": "Indoor season (Oct 23 – May 6)",
+          "indoor": 11,
+          "note": "Bubble; hourly rental"
+        },
+        {
+          "label": "Outdoor season",
+          "outdoor": 8,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "Prospect Park Alliance"
+    },
+    "features": [
+      "Lessons offered",
+      "Run by the Prospect Park Alliance"
+    ],
+    "detailSourceUrl": "https://www.prospectpark.org/visit-the-park/places-to-go/tennis-center/"
+  },
+  {
+    "id": "shore-road-playground-b082",
+    "propId": "B082",
+    "name": "Shore Road Playground",
+    "borough": "Brooklyn",
+    "location": "Shore Rd. & 95th St.",
+    "phone": "(718) 259-4016",
+    "courts": 4,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.6125,
+    "lon": -74.037,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Bay Ridge-95 St",
+        "routes": [
+          "R"
+        ],
+        "borough": "Bk",
+        "distanceM": 691
+      },
+      {
+        "name": "86 St",
+        "routes": [
+          "R"
+        ],
+        "borough": "Bk",
+        "distanceM": 1345
+      }
+    ],
+    "slug": "shore-road-playground-b082"
+  },
+  {
+    "id": "fort-washington-park-m028",
+    "propId": "M028",
+    "name": "Fort Washington Park",
+    "borough": "Manhattan",
+    "location": "Hudson River at 170th St.",
+    "phone": "(212) 304-2322",
+    "courts": 10,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons offered by Riverside Tennis Association; sign up at RiversideTennis.org (https://riversidetennis.org/ )",
+    "lat": 40.8488,
+    "lon": -73.9462,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "175 St",
+        "routes": [
+          "A"
+        ],
+        "borough": "M",
+        "distanceM": 568
+      },
+      {
+        "name": "181 St",
+        "routes": [
+          "A"
+        ],
+        "borough": "M",
+        "distanceM": 763
+      }
+    ],
+    "slug": "fort-washington-park-m028"
+  },
+  {
+    "id": "frederick-johnson-playground-m159",
+    "propId": "M159",
+    "name": "Frederick Johnson Playground",
+    "borough": "Manhattan",
+    "location": "151st St. east of 7th Ave.",
+    "phone": "(212) 234-9609",
+    "courts": 8,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.825,
+    "lon": -73.9356,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Harlem-148 St",
+        "routes": [
+          "3"
+        ],
+        "borough": "M",
+        "distanceM": 144
+      },
+      {
+        "name": "145 St",
+        "routes": [
+          "3"
+        ],
+        "borough": "M",
+        "distanceM": 512
+      }
+    ],
+    "slug": "frederick-johnson-playground-m159"
+  },
+  {
+    "id": "inwood-hill-park-m042",
+    "propId": "M042",
+    "name": "Inwood Hill Park",
+    "borough": "Manhattan",
+    "location": "207th St. and Seaman Ave.",
+    "phone": "(212) 304-2381",
+    "courts": 9,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": "Lessons Offered",
+    "lat": 40.8697,
+    "lon": -73.9217,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Inwood-207 St",
+        "routes": [
+          "A"
+        ],
+        "borough": "M",
+        "distanceM": 236
+      },
+      {
+        "name": "215 St",
+        "routes": [
+          "1"
+        ],
+        "borough": "M",
+        "distanceM": 541
+      }
+    ],
+    "slug": "inwood-hill-park-m042"
+  },
+  {
+    "id": "riverside-park-m071-96",
+    "propId": "M071",
+    "name": "Riverside Park",
+    "borough": "Manhattan",
+    "location": "Riverside Drive and W. 96th St.",
+    "phone": "(212) 978-0277",
+    "courts": 10,
+    "indoorOutdoor": "outdoor",
+    "surface": "clay",
+    "accessible": false,
+    "notes": "Lessons offered by Riverside Tennis Association; sign up at RiversideTennis.org (https://riversidetennis.org/ )",
+    "lat": 40.7967,
+    "lon": -73.977,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "96 St",
+        "routes": [
+          "1",
+          "2",
+          "3"
+        ],
+        "borough": "M",
+        "distanceM": 501
+      },
+      {
+        "name": "103 St",
+        "routes": [
+          "1"
+        ],
+        "borough": "M",
+        "distanceM": 787
+      }
+    ],
+    "slug": "riverside-park-m071-96"
+  },
+  {
+    "id": "riverside-park-m071-119",
+    "propId": "M071",
+    "name": "Riverside Park",
+    "borough": "Manhattan",
+    "location": "Riverside Drive and W. 119th St.",
+    "phone": "(212) 408-0266",
+    "courts": 10,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": "Lessons offered by Riverside Tennis Association; sign up at RiversideTennis.org (https://riversidetennis.org/ )",
+    "lat": 40.8118,
+    "lon": -73.9653,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "116 St-Columbia University",
+        "routes": [
+          "1"
+        ],
+        "borough": "M",
+        "distanceM": 464
+      },
+      {
+        "name": "125 St",
+        "routes": [
+          "1"
+        ],
+        "borough": "M",
+        "distanceM": 719
+      }
+    ],
+    "slug": "riverside-park-m071-119"
+  },
+  {
+    "id": "astoria-park-q004",
+    "propId": "Q004",
+    "name": "Astoria Park",
+    "borough": "Queens",
+    "location": "21st St. & Hoyt Ave.",
+    "phone": "(718) 626-8136",
+    "courts": 14,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.7756,
+    "lon": -73.9243,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Astoria Blvd",
+        "routes": [
+          "N",
+          "W"
+        ],
+        "borough": "Q",
+        "distanceM": 805
+      },
+      {
+        "name": "30 Av",
+        "routes": [
+          "N",
+          "W"
+        ],
+        "borough": "Q",
+        "distanceM": 1009
+      }
+    ],
+    "slug": "astoria-park-q004"
+  },
+  {
+    "id": "baisley-park-q005",
+    "propId": "Q005",
+    "name": "Baisley Park",
+    "borough": "Queens",
+    "location": "155th St. & 118th Ave.",
+    "phone": null,
+    "courts": 4,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6808,
+    "lon": -73.7872,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Jamaica Center-Parsons/Archer",
+        "routes": [
+          "E",
+          "J",
+          "Z"
+        ],
+        "borough": "Q",
+        "distanceM": 2648
+      },
+      {
+        "name": "Sutphin Blvd-Archer Av-JFK Airport",
+        "routes": [
+          "E",
+          "J",
+          "Z"
+        ],
+        "borough": "Q",
+        "distanceM": 2803
+      }
+    ],
+    "slug": "baisley-park-q005"
+  },
+  {
+    "id": "baisley-south-q005",
+    "propId": "Q005",
+    "name": "Baisley South",
+    "borough": "Queens",
+    "location": "N. Conduit Ave. & 150th St.",
+    "phone": null,
+    "courts": 4,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6696,
+    "lon": -73.7884,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Ozone Park-Lefferts Blvd",
+        "routes": [
+          "A"
+        ],
+        "borough": "Q",
+        "distanceM": 3640
+      },
+      {
+        "name": "Howard Beach-JFK Airport",
+        "routes": [
+          "A"
+        ],
+        "borough": "Q",
+        "distanceM": 3677
+      }
+    ],
+    "slug": "baisley-south-q005"
+  },
+  {
+    "id": "broad-channel-park-q460",
+    "propId": "Q460",
+    "name": "Broad Channel Park",
+    "borough": "Queens",
+    "location": "Crossbay Blvd. and E. 16-E. 18 Rds.",
+    "phone": "(718) 318-4000",
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6005,
+    "lon": -73.8196,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Broad Channel",
+        "routes": [
+          "A",
+          "S"
+        ],
+        "borough": "Q",
+        "distanceM": 930
+      },
+      {
+        "name": "Beach 90 St",
+        "routes": [
+          "A",
+          "S"
+        ],
+        "borough": "Q",
+        "distanceM": 1475
+      }
+    ],
+    "slug": "broad-channel-park-q460"
+  },
+  {
+    "id": "brookville-park-q008",
+    "propId": "Q008",
+    "name": "Brookville Park",
+    "borough": "Queens",
+    "location": "Brookville Blvd. & Southern Pkwy.",
+    "phone": "(718) 255-2620",
+    "courts": 6,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.6614,
+    "lon": -73.7442,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Far Rockaway-Mott Av",
+        "routes": [
+          "A"
+        ],
+        "borough": "Q",
+        "distanceM": 6453
+      },
+      {
+        "name": "Jamaica Center-Parsons/Archer",
+        "routes": [
+          "E",
+          "J",
+          "Z"
+        ],
+        "borough": "Q",
+        "distanceM": 6600
+      }
+    ],
+    "slug": "brookville-park-q008"
+  },
+  {
+    "id": "det-keith-l-williams-park-q121",
+    "propId": "Q121",
+    "name": "Det. Keith L. Williams Park",
+    "borough": "Queens",
+    "location": "Liberty Ave. & 173rd St.",
+    "phone": null,
+    "courts": 10,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.7035,
+    "lon": -73.7849,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Jamaica-179 St",
+        "routes": [
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 1021
+      },
+      {
+        "name": "169 St",
+        "routes": [
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 1067
+      }
+    ],
+    "slug": "det-keith-l-williams-park-q121"
+  },
+  {
+    "id": "flushing-fields-memorial-q086",
+    "propId": "Q086",
+    "name": "Flushing Fields Memorial",
+    "borough": "Queens",
+    "location": "149th St. & 25th Ave.",
+    "phone": "(718) 359-1297",
+    "courts": 8,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.769,
+    "lon": -73.8315,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Flushing-Main St",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 1053
+      },
+      {
+        "name": "Mets-Willets Point",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 1993
+      }
+    ],
+    "slug": "flushing-fields-memorial-q086"
+  },
+  {
+    "id": "forest-park-q015",
+    "propId": "Q015",
+    "name": "Forest Park",
+    "borough": "Queens",
+    "location": "Park Lane South & 89th St.",
+    "phone": "(718) 235-5871",
+    "courts": 14,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.6976,
+    "lon": -73.8557,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Woodhaven Blvd",
+        "routes": [
+          "J",
+          "Z"
+        ],
+        "borough": "Q",
+        "distanceM": 540
+      },
+      {
+        "name": "85 St-Forest Pkwy",
+        "routes": [
+          "J"
+        ],
+        "borough": "Q",
+        "distanceM": 680
+      }
+    ],
+    "slug": "forest-park-q015"
+  },
+  {
+    "id": "highland-park-lower-playground-q020",
+    "propId": "Q020",
+    "name": "Highland Park- Lower Playground",
+    "borough": "Queens",
+    "location": "Elton St. & Jamaica Ave.",
+    "phone": "(718) 235-5871",
+    "courts": 18,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "10 full courts, 8 36-foot youth courts.",
+    "lat": 40.6836,
+    "lon": -73.8884,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Cleveland St",
+        "routes": [
+          "J"
+        ],
+        "borough": "Bk",
+        "distanceM": 515
+      },
+      {
+        "name": "Van Siclen Av",
+        "routes": [
+          "J",
+          "Z"
+        ],
+        "borough": "Bk",
+        "distanceM": 679
+      }
+    ],
+    "slug": "highland-park-lower-playground-q020",
+    "features": [
+      "10 full courts plus 8 36-foot youth courts"
+    ],
+    "youthCourts": 8,
+    "detailSourceUrl": "https://www.nycgovparks.org/parks/highland-park"
+  },
+  {
+    "id": "juniper-valley-park-q102",
+    "propId": "Q102",
+    "name": "Juniper Valley Park",
+    "borough": "Queens",
+    "location": "62nd Ave. & 80th St.",
+    "phone": "(718) 326-2877",
+    "courts": 8,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.7204,
+    "lon": -73.876,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Middle Village-Metropolitan Av",
+        "routes": [
+          "M"
+        ],
+        "borough": "Q",
+        "distanceM": 1522
+      },
+      {
+        "name": "Woodhaven Blvd",
+        "routes": [
+          "M",
+          "R"
+        ],
+        "borough": "Q",
+        "distanceM": 1524
+      }
+    ],
+    "slug": "juniper-valley-park-q102"
+  },
+  {
+    "id": "kissena-park-q024-4",
+    "propId": "Q024",
+    "name": "Kissena Park",
+    "borough": "Queens",
+    "location": "Rose & Oak Aves.",
+    "phone": "(718) 359-1297",
+    "courts": 4,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": "Lessons Offered",
+    "lat": 40.7432,
+    "lon": -73.8043,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Flushing-Main St",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 2832
+      },
+      {
+        "name": "Mets-Willets Point",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 3706
+      }
+    ],
+    "slug": "kissena-park-q024-4"
+  },
+  {
+    "id": "kissena-park-q024-8",
+    "propId": "Q024",
+    "name": "Kissena Park",
+    "borough": "Queens",
+    "location": "Rose & Oak Aves.",
+    "phone": "(718) 359-1297",
+    "courts": 8,
+    "indoorOutdoor": "outdoor",
+    "surface": "hartro",
+    "accessible": true,
+    "notes": "Lessons Offered",
+    "lat": 40.7432,
+    "lon": -73.8043,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Flushing-Main St",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 2832
+      },
+      {
+        "name": "Mets-Willets Point",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 3706
+      }
+    ],
+    "slug": "kissena-park-q024-8"
+  },
+  {
+    "id": "louis-pasteur-park-q369",
+    "propId": "Q369",
+    "name": "Louis Pasteur Park",
+    "borough": "Queens",
+    "location": "52 Ave. & Marathon Pkwy.",
+    "phone": null,
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.7617,
+    "lon": -73.735,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Jamaica-179 St",
+        "routes": [
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 6831
+      },
+      {
+        "name": "169 St",
+        "routes": [
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 7539
+      }
+    ],
+    "slug": "louis-pasteur-park-q369"
+  },
+  {
+    "id": "michaelis-bayswater-park-q007",
+    "propId": "Q007",
+    "name": "Michaelis Bayswater Park",
+    "borough": "Queens",
+    "location": "32nd St. & Dickens Ave.",
+    "phone": "(718) 318-4000",
+    "courts": 6,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.5986,
+    "lon": -73.7683,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Beach 36 St",
+        "routes": [
+          "A"
+        ],
+        "borough": "Q",
+        "distanceM": 356
+      },
+      {
+        "name": "Beach 25 St",
+        "routes": [
+          "A"
+        ],
+        "borough": "Q",
+        "distanceM": 609
+      }
+    ],
+    "slug": "michaelis-bayswater-park-q007"
+  },
+  {
+    "id": "maurice-park-q131",
+    "propId": "Q131",
+    "name": "Maurice Park",
+    "borough": "Queens",
+    "location": "Maurice Ave., LIE Service Rd. Westbound",
+    "phone": "(718) 326-2877",
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.7274,
+    "lon": -73.904,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "52 St",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 1997
+      },
+      {
+        "name": "61 St-Woodside",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 2029
+      }
+    ],
+    "slug": "maurice-park-q131"
+  },
+  {
+    "id": "police-officer-edward-byrne-park-q092",
+    "propId": "Q092",
+    "name": "Police Officer Edward Byrne Park",
+    "borough": "Queens",
+    "location": "North Conduit Ave. & 134-135 Street",
+    "phone": null,
+    "courts": 4,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6672,
+    "lon": -73.8071,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Howard Beach-JFK Airport",
+        "routes": [
+          "A"
+        ],
+        "borough": "Q",
+        "distanceM": 2095
+      },
+      {
+        "name": "Aqueduct-N Conduit Av",
+        "routes": [
+          "A"
+        ],
+        "borough": "Q",
+        "distanceM": 2277
+      }
+    ],
+    "slug": "police-officer-edward-byrne-park-q092"
+  },
+  {
+    "id": "rockaway-community-park-q371",
+    "propId": "Q371",
+    "name": "Rockaway Community Park",
+    "borough": "Queens",
+    "location": "Alamdea Ave. btwn B51 & B56",
+    "phone": "(718) 318-4000",
+    "courts": 3,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.5985,
+    "lon": -73.7835,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Beach 60 St",
+        "routes": [
+          "A"
+        ],
+        "borough": "Q",
+        "distanceM": 802
+      },
+      {
+        "name": "Beach 44 St",
+        "routes": [
+          "A"
+        ],
+        "borough": "Q",
+        "distanceM": 884
+      }
+    ],
+    "slug": "rockaway-community-park-q371"
+  },
+  {
+    "id": "roy-wilkins-park-q448",
+    "propId": "Q448",
+    "name": "Roy Wilkins Park",
+    "borough": "Queens",
+    "location": "Merrick Blvd. & 119 Ave.",
+    "phone": "(718) 276-8690",
+    "courts": 4,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.686,
+    "lon": -73.77,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Jamaica Center-Parsons/Archer",
+        "routes": [
+          "E",
+          "J",
+          "Z"
+        ],
+        "borough": "Q",
+        "distanceM": 3178
+      },
+      {
+        "name": "Jamaica-179 St",
+        "routes": [
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 3184
+      }
+    ],
+    "slug": "roy-wilkins-park-q448"
+  },
+  {
+    "id": "springfield-park-q107",
+    "propId": "Q107",
+    "name": "Springfield Park",
+    "borough": "Queens",
+    "location": "147 Ave. & Springfield Ave.",
+    "phone": "(718) 225-2620",
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6598,
+    "lon": -73.7623,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Jamaica Center-Parsons/Archer",
+        "routes": [
+          "E",
+          "J",
+          "Z"
+        ],
+        "borough": "Q",
+        "distanceM": 5734
+      },
+      {
+        "name": "Howard Beach-JFK Airport",
+        "routes": [
+          "A"
+        ],
+        "borough": "Q",
+        "distanceM": 5736
+      }
+    ],
+    "slug": "springfield-park-q107"
+  },
+  {
+    "id": "st-albans-park-q051",
+    "propId": "Q051",
+    "name": "St. Albans Park",
+    "borough": "Queens",
+    "location": "Merrick Blvd. & 172nd St.",
+    "phone": null,
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6939,
+    "lon": -73.7801,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Jamaica Center-Parsons/Archer",
+        "routes": [
+          "E",
+          "J",
+          "Z"
+        ],
+        "borough": "Q",
+        "distanceM": 1994
+      },
+      {
+        "name": "Jamaica-179 St",
+        "routes": [
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 2108
+      }
+    ],
+    "slug": "st-albans-park-q051"
+  },
+  {
+    "id": "victor-hanson-community-center-rochdale-park-q413",
+    "propId": "Q413",
+    "name": "Victor Hanson Community Center (Rochdale Park)",
+    "borough": "Queens",
+    "location": "Guy Brewer Blvd. & 134th Ave.",
+    "phone": "(718) 978-1536",
+    "courts": 6,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6744,
+    "lon": -73.7739,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Jamaica Center-Parsons/Archer",
+        "routes": [
+          "E",
+          "J",
+          "Z"
+        ],
+        "borough": "Q",
+        "distanceM": 3845
+      },
+      {
+        "name": "Sutphin Blvd-Archer Av-JFK Airport",
+        "routes": [
+          "E",
+          "J",
+          "Z"
+        ],
+        "borough": "Q",
+        "distanceM": 4082
+      }
+    ],
+    "slug": "victor-hanson-community-center-rochdale-park-q413"
+  },
+  {
+    "id": "east-elmhurst-ps-127-q373",
+    "propId": "Q373",
+    "name": "East Elmhurst (PS 127)",
+    "borough": "Queens",
+    "location": "25 Ave. & 98 St.-100 St.",
+    "phone": "(718) 426-4347",
+    "courts": 1,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.7651,
+    "lon": -73.8707,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Junction Blvd",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 1777
+      },
+      {
+        "name": "103 St-Corona Plaza",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 1823
+      }
+    ],
+    "slug": "east-elmhurst-ps-127-q373"
+  },
+  {
+    "id": "flushing-meadows-corona-park-q099",
+    "propId": "Q099",
+    "name": "Flushing Meadows Corona Park",
+    "borough": "Queens",
+    "location": "Flushing Meadows Corona Park",
+    "phone": "(718) 760-6999",
+    "courts": 11,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.7405689,
+    "lon": -73.8428304,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Mets-Willets Point",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 1580
+      },
+      {
+        "name": "111 St",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 1628
+      }
+    ],
+    "slug": "flushing-meadows-corona-park-q099"
+  },
+  {
+    "id": "charles-kasper-tennis-courts-r015",
+    "propId": "R015",
+    "name": "Charles Kasper Tennis Courts",
+    "borough": "Staten Island",
+    "location": "Bard Ave. & Delafield Place",
+    "phone": "(718) 667-3545",
+    "courts": 6,
+    "indoorOutdoor": "outdoor",
+    "surface": "all-weather",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.6433,
+    "lon": -74.1087,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Tompkinsville",
+        "routes": [
+          "SIR"
+        ],
+        "borough": "SI",
+        "distanceM": 2943
+      },
+      {
+        "name": "St George",
+        "routes": [
+          "SIR"
+        ],
+        "borough": "SI",
+        "distanceM": 2958
+      }
+    ],
+    "slug": "charles-kasper-tennis-courts-r015"
+  },
+  {
+    "id": "wolfe-s-pond-park-r031",
+    "propId": "R031",
+    "name": "Wolfe's Pond Park",
+    "borough": "Staten Island",
+    "location": "Cornelia Ave., off of Hylan Blvd.",
+    "phone": "(718) 667-3545",
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "all-weather",
+    "accessible": true,
+    "notes": "Lessons Offered",
+    "lat": 40.5194,
+    "lon": -74.1868,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Prince's Bay",
+        "routes": [
+          "SIR"
+        ],
+        "borough": "SI",
+        "distanceM": 1311
+      },
+      {
+        "name": "Huguenot",
+        "routes": [
+          "SIR"
+        ],
+        "borough": "SI",
+        "distanceM": 1642
+      }
+    ],
+    "slug": "wolfe-s-pond-park-r031"
+  },
+  {
+    "id": "sportime-at-randall-s-island-m104",
+    "propId": "M104",
+    "name": "Sportime at Randall's Island",
+    "borough": "Manhattan",
+    "location": "Randall's Island Park",
+    "phone": "(212) 915-9330",
+    "courts": 29,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "The Sportime Tennis Center is a concession offering half of its available courts to NYC Parks Tennis Permit (/things-to-do/tennis) holders during the outdoor season, which is from the Friday before Memorial Day through Labor Day. For more information, visit the Sportime Randall's Island tennis page. Designated NYC Parks Courts:\n\n       Walk-ins only for designated NYC Parks courts and Online Reservation System for limited amount of courts to be reserved and paid ahead of time.    limited to one (1) hour for singles play, and two (2) hours for doubles play, although players may keep playing after their reserved times have ended if courts are available, upon confirming such availability with club staff.      All players using designated NYC Parks courts must affiliate with SPORTIME as an associate/non-member, and complete a waiver, prior to play. No Exceptions.    A reserved court is forfeited if the reserving player has not arrived by 5 minutes past the start time. Both hard and soft court surfaces are available at this location.",
+    "lat": 40.7943,
+    "lon": -73.9198,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Cypress Av",
+        "routes": [
+          "6"
+        ],
+        "borough": "Bx",
+        "distanceM": 1323
+      },
+      {
+        "name": "Brook Av",
+        "routes": [
+          "6"
+        ],
+        "borough": "Bx",
+        "distanceM": 1476
+      }
+    ],
+    "slug": "sportime-at-randall-s-island-m104",
+    "displayName": "SPORTIME Randall's Island / John McEnroe Tennis Academy",
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 15,
+        "detail": "Laykold"
+      },
+      {
+        "surface": "har-tru",
+        "count": 14,
+        "detail": "Har-Tru; 7 sub-irrigated Hydro-Q"
+      }
+    ],
+    "season": {
+      "summary": "Membership club with year-round access: 10 indoor hard courts in permanent conditioned buildings; 7 clay courts under a new year-round air structure; 12 more courts play outdoors April–November, all lighted for evening play.",
+      "periods": [
+        {
+          "label": "Year-round indoor",
+          "indoor": 10,
+          "surface": "hard",
+          "note": "Permanent conditioned buildings"
+        },
+        {
+          "label": "Year-round clay",
+          "indoor": 7,
+          "surface": "clay",
+          "note": "Conditioned air structure"
+        },
+        {
+          "label": "Outdoor season (Apr–Nov)",
+          "outdoor": 12,
+          "note": "All 12 lighted for evening play"
+        }
+      ],
+      "permitRequired": false,
+      "membershipRequired": "Yes for most programs; call for guest play options"
+    },
+    "features": [
+      "AI line calling on hard courts",
+      "12 lighted outdoor courts for evening play",
+      "3 padel courts",
+      "Climate-controlled permanent indoor buildings",
+      "Pro shop with 24-hour stringing",
+      "Cafe/bar",
+      "Locker rooms, lounges, event space",
+      "Home of the John McEnroe Tennis Academy"
+    ],
+    "hours": "Daily 6:00 AM – 11:00 PM",
+    "detailSourceUrl": "https://www.sportimeny.com/nyc/about",
+    "isFlagship": true
+  },
+  {
+    "id": "sutton-tennis-at-queensboro-oval-m070",
+    "propId": "M070",
+    "name": "Sutton Tennis at Queensboro Oval",
+    "borough": "Manhattan",
+    "location": "York Ave. Between E 59 St. & E 60 St.",
+    "phone": "(212) 751-3452",
+    "courts": 8,
+    "indoorOutdoor": "indoor",
+    "surface": "clay",
+    "accessible": true,
+    "notes": "Lessons are offered. Six courts are available to NYC Parks tennis permit holders from April 14 - September 14. For booking courts and program information please call or visit Sutton East Tennis Club's (https://www.suttoneasttennis.com) website.",
+    "lat": 40.7594,
+    "lon": -73.9602,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Roosevelt Island",
+        "routes": [
+          "M"
+        ],
+        "borough": "M",
+        "distanceM": 585
+      },
+      {
+        "name": "Lexington Av/59 St",
+        "routes": [
+          "N",
+          "R",
+          "W"
+        ],
+        "borough": "M",
+        "distanceM": 696
+      }
+    ],
+    "slug": "sutton-tennis-at-queensboro-oval-m070",
+    "displayName": "Sutton East Tennis at Queensboro Oval",
+    "surfaceBreakdown": [
+      {
+        "surface": "clay",
+        "count": 8,
+        "detail": "Red clay under the Queensboro Bridge"
+      }
+    ],
+    "season": {
+      "summary": "Permit play on 6 of the 8 clay courts from April 14 to September 14; Sutton East Tennis Club operates the site the rest of the year as a pay-per-play club.",
+      "periods": [
+        {
+          "label": "Permit season (Apr 14 – Sep 14)",
+          "outdoor": 6,
+          "note": "NYC Parks permit required"
+        },
+        {
+          "label": "Off-season",
+          "note": "Operated by Sutton East — hourly rental, no permit needed"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "Sutton East Tennis Club"
+    },
+    "features": [
+      "Rare public clay in Manhattan",
+      "No membership required — hourly court time, clinics, private lessons",
+      "Shop and stringing on site",
+      "Operated by Sutton East Tennis Club"
+    ],
+    "detailSourceUrl": "https://www.suttoneasttennis.com"
+  },
+  {
+    "id": "commonpoint-queens-tennis-and-athletic-center-at-alley-pond-q001a",
+    "propId": "Q001A",
+    "name": "Commonpoint Queens Tennis and Athletic Center at Alley Pond",
+    "borough": "Queens",
+    "location": "Queens Village 79-20 Winchester Boulevard",
+    "phone": "(718) 255-2127",
+    "courts": 16,
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons offered. During the indoor season (October - April), 11 courts are available to rent for a fee. During the outdoor season (May – September), 11 courts are available for Parks tennis permit holders. For booking courts and program information please call (718) 255-2127 or visit Commonpoint Queens Tennis and Athletic Center's website (https://www.commonpointqueens.org/hours-locations/tennis/).",
+    "lat": 40.7394,
+    "lon": -73.7361,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Jamaica-179 St",
+        "routes": [
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 5002
+      },
+      {
+        "name": "169 St",
+        "routes": [
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 5816
+      }
+    ],
+    "slug": "commonpoint-queens-tennis-and-athletic-center-at-alley-pond-q001a",
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 16
+      }
+    ],
+    "season": {
+      "summary": "Commonpoint Queens operates 16 hard courts: 11 bubbled October–April (hourly rental); 11 outdoor permit courts May–September.",
+      "periods": [
+        {
+          "label": "Indoor season (Oct–Apr)",
+          "indoor": 11,
+          "note": "Bubble; hourly rental"
+        },
+        {
+          "label": "Outdoor season (May–Sep)",
+          "outdoor": 11,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "Commonpoint Queens"
+    },
+    "features": [
+      "Lessons offered",
+      "Operated by Commonpoint Queens"
+    ],
+    "detailSourceUrl": "https://www.commonpointqueens.org/hours-locations/tennis/"
+  },
+  {
+    "id": "cunningham-tennis-center-q021",
+    "propId": "Q021",
+    "name": "Cunningham Tennis Center",
+    "borough": "Queens",
+    "location": "Fresh Meadows 196-00 Union Turnpike",
+    "phone": "(718) 740-6800",
+    "courts": 20,
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": "Lessons offered. During the indoor/bubbled season, 10 courts are bubbled (The day after Columbus Day-April 27) and can be rented for a fee. During the Outdoor season 15 courts are available to Parks tennis permit holders. For booking courts and program information please call or visit the Cunningham Tennis (https://cunninghamtennis.com/) website.",
+    "lat": 40.7355,
+    "lon": -73.7905,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Jamaica-179 St",
+        "routes": [
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 2603
+      },
+      {
+        "name": "169 St",
+        "routes": [
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 2795
+      }
+    ],
+    "slug": "cunningham-tennis-center-q021",
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 20
+      }
+    ],
+    "season": {
+      "summary": "10 bubbled courts in the indoor season (hourly rental); 15 outdoor permit courts in season.",
+      "periods": [
+        {
+          "label": "Indoor season (day after Columbus Day – Apr 27)",
+          "indoor": 10,
+          "note": "Bubble; hourly rental"
+        },
+        {
+          "label": "Outdoor season",
+          "outdoor": 15,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "Cunningham Tennis"
+    },
+    "features": [
+      "Lessons offered",
+      "Operated by Cunningham Tennis"
+    ],
+    "detailSourceUrl": "https://cunninghamtennis.com/"
+  },
+  {
+    "id": "greenbelt-recreation-center-r129",
+    "propId": "R129",
+    "name": "Greenbelt Recreation Center",
+    "borough": "Staten Island",
+    "location": "501 Brielle Avenue",
+    "phone": "(718) 667-3545",
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.5917809,
+    "lon": -74.1392614,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "New Dorp",
+        "routes": [
+          "SIR"
+        ],
+        "borough": "SI",
+        "distanceM": 2758
+      },
+      {
+        "name": "Grant City",
+        "routes": [
+          "SIR"
+        ],
+        "borough": "SI",
+        "distanceM": 2874
+      }
+    ],
+    "slug": "greenbelt-recreation-center-r129",
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 2,
+        "detail": "Inside the Greenbelt Recreation Center"
+      }
+    ],
+    "season": {
+      "summary": "2 indoor courts inside the Greenbelt Recreation Center — the only indoor public courts in Staten Island. NYC Parks lists the site as outdoor in its feed; treat hours and access via the Rec Center.",
+      "periods": [
+        {
+          "label": "Year-round indoor",
+          "indoor": 2
+        }
+      ],
+      "permitRequired": false
+    },
+    "features": [
+      "Only indoor public courts in Staten Island",
+      "Inside the Greenbelt Recreation Center"
+    ],
+    "detailSourceUrl": "https://www.nycgovparks.org/parks/greenbelt"
+  },
+  {
+    "id": "stadium-tennis-center-at-mill-pond-park-x344",
+    "propId": "X344",
+    "name": "Stadium Tennis Center at Mill Pond Park",
+    "borough": "Bronx",
+    "location": "Gateway Center Boulevard (Exterior Street) and East 150th Street",
+    "phone": "(718) 665-4684",
+    "courts": 16,
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": "Lessons Offered. During the indoor season (The day after Columbus Day – April 27), there are 4 outdoor courts available, and 12 courts are bubbled and can be rented for a fee. During the outdoor season, 8 outdoor courts are available to Parks tennis permit holders. For booking courts and program information please call or visit the Stadium Tennis Center (http://www.stadiumtennisnyc.com/) website for more information.",
+    "lat": 40.8218,
+    "lon": -73.9248,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "149 St-Hostos",
+        "routes": [
+          "2",
+          "5"
+        ],
+        "borough": "Bx",
+        "distanceM": 410
+      }
+    ],
+    "slug": "stadium-tennis-center-at-mill-pond-park-x344",
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 16
+      }
+    ],
+    "season": {
+      "summary": "8 outdoor permit courts in season; in the indoor season 12 courts are bubbled (hourly rental) with 4 left open-air.",
+      "periods": [
+        {
+          "label": "Indoor season (day after Columbus Day – Apr 27)",
+          "indoor": 12,
+          "note": "Bubble; hourly rental"
+        },
+        {
+          "label": "Outdoor season",
+          "outdoor": 8,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal"
+    },
+    "features": [
+      "Lessons offered",
+      "Stadium court hosting USTA Pro Circuit events"
+    ],
+    "detailSourceUrl": "https://www.stadiumtennisnyc.com/"
+  },
+  {
+    "id": "south-oxford-park-b407",
+    "propId": "B407",
+    "name": "South Oxford Park",
+    "borough": "Brooklyn",
+    "location": "Cumberland Street between Atlantic Commons and Atlantic Avenue",
+    "phone": null,
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.6836,
+    "lon": -73.9722,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Lafayette Av",
+        "routes": [
+          "C"
+        ],
+        "borough": "Bk",
+        "distanceM": 316
+      },
+      {
+        "name": "Bergen St",
+        "routes": [
+          "2",
+          "3"
+        ],
+        "borough": "Bk",
+        "distanceM": 393
+      }
+    ],
+    "slug": "south-oxford-park-b407"
+  },
+  {
+    "id": "governor-smith-playground-x210",
+    "propId": "X210",
+    "name": "Governor Smith Playground",
+    "borough": "Bronx",
+    "location": "Morris Avenue between E. 151 and E. 153 Streets",
+    "phone": null,
+    "courts": 3,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.8196,
+    "lon": -73.9202,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "3 Av-149 St",
+        "routes": [
+          "2",
+          "5"
+        ],
+        "borough": "Bx",
+        "distanceM": 439
+      },
+      {
+        "name": "149 St-Hostos",
+        "routes": [
+          "2",
+          "5"
+        ],
+        "borough": "Bx",
+        "distanceM": 564
+      }
+    ],
+    "slug": "governor-smith-playground-x210"
+  },
+  {
+    "id": "washington-market-park-m308",
+    "propId": "M308",
+    "name": "Washington Market Park",
+    "borough": "Manhattan",
+    "location": "Chambers St. & West St.",
+    "phone": null,
+    "courts": 1,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.7171,
+    "lon": -74.0123,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Chambers St",
+        "routes": [
+          "1",
+          "2",
+          "3"
+        ],
+        "borough": "M",
+        "distanceM": 313
+      }
+    ],
+    "slug": "washington-market-park-m308"
+  },
+  {
+    "id": "cooper-park-tennis-courts-b025",
+    "propId": "B025",
+    "name": "Cooper Park Tennis Courts",
+    "borough": "Brooklyn",
+    "location": "Morgan Ave, between Maspeth Ave and Sharon St",
+    "phone": null,
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.716,
+    "lon": -73.9364,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Grand St",
+        "routes": [
+          "L"
+        ],
+        "borough": "Bk",
+        "distanceM": 579
+      },
+      {
+        "name": "Graham Av",
+        "routes": [
+          "L"
+        ],
+        "borough": "Bk",
+        "distanceM": 664
+      }
+    ],
+    "slug": "cooper-park-tennis-courts-b025"
+  },
+  {
+    "id": "astoria-heights-playground-q014",
+    "propId": "Q014",
+    "name": "Astoria Heights Playground",
+    "borough": "Queens",
+    "location": "Between 45th and 46th Street at 30th Road",
+    "phone": null,
+    "courts": 3,
+    "indoorOutdoor": "outdoor",
+    "surface": null,
+    "accessible": false,
+    "notes": null,
+    "lat": 40.7685,
+    "lon": -73.914,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Astoria Blvd",
+        "routes": [
+          "N",
+          "W"
+        ],
+        "borough": "Q",
+        "distanceM": 378
+      },
+      {
+        "name": "30 Av",
+        "routes": [
+          "N",
+          "W"
+        ],
+        "borough": "Q",
+        "distanceM": 658
+      }
+    ],
+    "slug": "astoria-heights-playground-q014"
+  },
+  {
+    "id": "world-s-fair-playground-q099",
+    "propId": "Q099",
+    "name": "World's Fair Playground",
+    "borough": "Queens",
+    "location": "62nd Drive & Grand Central Parkway Extension",
+    "phone": null,
+    "courts": 1,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.7375,
+    "lon": -73.8464,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "67 Av",
+        "routes": [
+          "M",
+          "R"
+        ],
+        "borough": "Q",
+        "distanceM": 1332
+      },
+      {
+        "name": "63 Dr-Rego Park",
+        "routes": [
+          "M",
+          "R"
+        ],
+        "borough": "Q",
+        "distanceM": 1538
+      }
+    ],
+    "slug": "world-s-fair-playground-q099"
+  },
+  {
+    "id": "fairview-park-r153",
+    "propId": "R153",
+    "name": "Fairview Park",
+    "borough": "Staten Island",
+    "location": "Bricktown Way, near parking lot",
+    "phone": null,
+    "courts": 2,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": true,
+    "notes": null,
+    "lat": 40.5315,
+    "lon": -74.2317,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Richmond Valley",
+        "routes": [
+          "SIR"
+        ],
+        "borough": "SI",
+        "distanceM": 1337
+      },
+      {
+        "name": "Pleasant Plains",
+        "routes": [
+          "SIR"
+        ],
+        "borough": "SI",
+        "distanceM": 1547
+      }
+    ],
+    "slug": "fairview-park-r153"
+  },
+  {
+    "id": "pier-42-m369",
+    "propId": "M369",
+    "name": "Pier 42",
+    "borough": "Manhattan",
+    "location": "East River Greenway (South Side of FDR Dr. at Gouverneur St.)",
+    "phone": null,
+    "courts": 4,
+    "indoorOutdoor": "outdoor",
+    "surface": null,
+    "accessible": false,
+    "notes": null,
+    "lat": 40.716,
+    "lon": -73.9797,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "Delancey St-Essex St",
+        "routes": [
+          "M",
+          "J",
+          "Z"
+        ],
+        "borough": "M",
+        "distanceM": 701
+      }
+    ],
+    "slug": "pier-42-m369"
+  },
+  {
+    "id": "howard-bennett-playground-m217",
+    "propId": "M217",
+    "name": "Howard Bennett Playground",
+    "borough": "Manhattan",
+    "location": "W. 136 St.",
+    "phone": null,
+    "courts": 6,
+    "indoorOutdoor": "outdoor",
+    "surface": "hard",
+    "accessible": false,
+    "notes": null,
+    "lat": 40.7579554,
+    "lon": -73.9855319,
+    "source": "nyc-parks",
+    "nearestSubway": [
+      {
+        "name": "Times Sq-42 St",
+        "routes": [
+          "S"
+        ],
+        "borough": "M",
+        "distanceM": 227
+      },
+      {
+        "name": "49 St",
+        "routes": [
+          "N",
+          "R",
+          "W"
+        ],
+        "borough": "M",
+        "distanceM": 246
+      }
+    ],
+    "slug": "howard-bennett-playground-m217"
+  },
+  {
+    "id": "central-park-m010",
+    "propId": "M010",
+    "name": "Central Park",
+    "borough": "Manhattan",
+    "location": "93d St. near West Drive",
+    "phone": "(212) 280-0206",
+    "courts": 30,
+    "indoorOutdoor": "outdoor",
+    "surface": "mixed",
+    "accessible": false,
+    "notes": "Lessons Offered",
+    "lat": 40.78987,
+    "lon": -73.96206,
+    "source": "nyc-parks",
+    "geoSource": "manual",
+    "nearestSubway": [
+      {
+        "name": "96 St",
+        "routes": [
+          "C",
+          "B"
+        ],
+        "borough": "M",
+        "distanceM": 297
+      },
+      {
+        "name": "103 St",
+        "routes": [
+          "C",
+          "B"
+        ],
+        "borough": "M",
+        "distanceM": 694
+      }
+    ],
+    "surfaceBreakdown": [
+      {
+        "surface": "fast-dry",
+        "count": 26,
+        "detail": "Har-Tru-style fast-dry clay courts, open 7 AM in season"
+      },
+      {
+        "surface": "hard",
+        "count": 4
+      }
+    ],
+    "slug": "central-park-m010",
+    "season": {
+      "summary": "NYC Parks permit courts: 30 courts in one complex just inside the park's west boundary at 93rd–96th St — 26 fast-dry (Har-Tru-style clay) and 4 hard — open from the first Saturday in April to the Sunday before Thanksgiving, 7 AM to dusk. Online reservations available.",
+      "periods": [
+        {
+          "label": "Tennis season (Apr–Nov)",
+          "outdoor": 30,
+          "note": "Permit required; earliest opening in the system (7 AM)"
+        }
+      ],
+      "permitRequired": true
+    },
+    "features": [
+      "Online court reservations ($15/hr, up to 7 days ahead)",
+      "Attendant staff on site",
+      "Opens 7 AM — earliest in the parks system",
+      "Locker rentals for permit holders",
+      "Lessons offered"
+    ],
+    "detailSourceUrl": "https://www.nycgovparks.org/permits/tennis-permits"
+  },
+  {
+    "id": "club-usta-bjktc",
+    "name": "USTA Billie Jean King National Tennis Center",
+    "borough": "Queens",
+    "location": "Flushing Meadows Corona Park, Flushing, NY 11368",
+    "phone": "(718) 760-6200",
+    "courts": 30,
+    "courtsNote": "22 outdoor + 12 indoor + 4 stadium courts (some overlap in counts)",
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": true,
+    "lat": 40.7495765,
+    "lon": -73.8465422,
+    "geoSource": "osm",
+    "notes": "Home of the US Open, open to the public year-round. 22 outdoor courts, 12 indoor courts, and four stadium courts. Field courts can be booked by the hour; indoor courts bookable year-round. No NYC Parks permit required.",
+    "access": "pay-per-hour / membership",
+    "website": "https://www.ntc.usta.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "Mets-Willets Point",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 566
+      },
+      {
+        "name": "111 St",
+        "routes": [
+          "7"
+        ],
+        "borough": "Q",
+        "distanceM": 778
+      }
+    ],
+    "slug": "usta-billie-jean-king-national-tennis-center-club",
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 22,
+        "detail": "Outdoor Laykold field courts — the US Open surface"
+      },
+      {
+        "surface": "hard",
+        "count": 12,
+        "detail": "Indoor courts, year-round"
+      }
+    ],
+    "surfaceBreakdownNote": "Plus 4 stadium courts; counts overlap with the 22 outdoor courts (stadium courts are part of the field-court total). The 22+12=34 sum intentionally exceeds the 30 headline count because the USTA counts them separately.",
+    "breakdownSumsExceedTotal": true,
+    "season": {
+      "summary": "The US Open complex, open to the public: 22 outdoor Laykold field courts bookable by the hour in season; 12 indoor courts available year-round.",
+      "periods": [
+        {
+          "label": "Outdoor season (spring–fall)",
+          "outdoor": 22,
+          "note": "Field courts bookable by the hour"
+        },
+        {
+          "label": "Year-round indoor",
+          "indoor": 12,
+          "note": "Bookable with punch card or membership"
+        }
+      ],
+      "permitRequired": false,
+      "membershipRequired": "None — hourly court time; punch card or membership optional"
+    },
+    "features": [
+      "US Open stadium complex: Arthur Ashe, Louis Armstrong, Grandstand",
+      "Play on the same Laykold surface as the US Open",
+      "Field courts bookable by the hour",
+      "Public indoor courts year-round"
+    ],
+    "hours": "Varies; indoor center open year-round",
+    "detailSourceUrl": "https://www.ntc.usta.com",
+    "isFlagship": true
+  },
+  {
+    "id": "club-manhattan-plaza",
+    "name": "Manhattan Plaza Racquet Club",
+    "borough": "Manhattan",
+    "location": "450 West 43rd St, New York, NY 10036",
+    "phone": "(212) 594-0554",
+    "courts": 5,
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": true,
+    "lat": 40.7592,
+    "lon": -73.9928,
+    "notes": "Five indoor, year-round, temperature-controlled hard courts in the heart of Midtown. An Advantage Tennis Clubs location serving the community for 40+ years, with a strong junior development program.",
+    "access": "membership & open court time",
+    "website": "https://www.advantagetennisclubs.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "42 St-Port Authority Bus Terminal",
+        "routes": [
+          "A",
+          "C",
+          "E"
+        ],
+        "borough": "M",
+        "distanceM": 333
+      },
+      {
+        "name": "Times Sq-42 St",
+        "routes": [
+          "7"
+        ],
+        "borough": "M",
+        "distanceM": 597
+      }
+    ],
+    "slug": "manhattan-plaza-racquet-club-club"
+  },
+  {
+    "id": "club-roosevelt-island",
+    "name": "Roosevelt Island Racquet Club",
+    "borough": "Queens",
+    "location": "261 Main St, Roosevelt Island, NY 10044",
+    "phone": "(212) 935-0250",
+    "courts": 12,
+    "indoorOutdoor": "indoor",
+    "surface": "clay",
+    "accessible": true,
+    "lat": 40.756841,
+    "lon": -73.9547461,
+    "geoSource": "osm",
+    "notes": "Twelve indoor, year-round, temperature-controlled Har-Tru clay courts on Roosevelt Island's Main Street — \"NYC's tennis oasis\" since 1992. Members and hourly guests welcome; reachable via the Roosevelt Island tram or the F train.",
+    "access": "membership & open court time",
+    "website": "https://www.advantagetennisclubs.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "Roosevelt Island",
+        "routes": [
+          "M"
+        ],
+        "borough": "M",
+        "distanceM": 285
+      },
+      {
+        "name": "21 St-Queensbridge",
+        "routes": [
+          "M"
+        ],
+        "borough": "Q",
+        "distanceM": 1045
+      }
+    ],
+    "slug": "roosevelt-island-racquet-club-club"
+  },
+  {
+    "id": "club-new-york-tennis",
+    "name": "New York Tennis Club",
+    "borough": "Bronx",
+    "location": "3081 Harding Ave, Bronx, NY 10465",
+    "phone": "(718) 239-7919",
+    "courts": 6,
+    "indoorOutdoor": "indoor",
+    "surface": "clay",
+    "accessible": false,
+    "lat": 40.8285,
+    "lon": -73.8251,
+    "notes": "New York's oldest tennis club (est. 1885), a quiet gem in Throggs Neck with six indoor, temperature-controlled Har-Tru clay courts. Membership-based with guest privileges.",
+    "access": "membership & guests",
+    "website": "https://www.advantagetennisclubs.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "Middletown Rd",
+        "routes": [
+          "6"
+        ],
+        "borough": "Bx",
+        "distanceM": 1952
+      },
+      {
+        "name": "Westchester Sq-E Tremont Av",
+        "routes": [
+          "6"
+        ],
+        "borough": "Bx",
+        "distanceM": 1965
+      }
+    ],
+    "slug": "new-york-tennis-club-club"
+  },
+  {
+    "id": "club-west-side",
+    "name": "The West Side Tennis Club",
+    "borough": "Queens",
+    "location": "1 Tennis Pl, Forest Hills, Queens, NY 11375",
+    "phone": "(718) 268-2300",
+    "courts": 38,
+    "indoorOutdoor": "outdoor",
+    "surface": "mixed",
+    "accessible": false,
+    "lat": 40.7197,
+    "lon": -73.8444,
+    "notes": "Historic home of the US Open (1915–1977) and its 1923 stadium. 38 courts across grass, clay, and hard — one of the only clubs in the country with all three surfaces. Membership-based with guest and event access.",
+    "access": "membership & guests",
+    "website": "https://www.foresthillstennis.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "Forest Hills-71 Av",
+        "routes": [
+          "E",
+          "F",
+          "M",
+          "R"
+        ],
+        "borough": "Q",
+        "distanceM": 222
+      },
+      {
+        "name": "75 Av",
+        "routes": [
+          "E",
+          "F"
+        ],
+        "borough": "Q",
+        "distanceM": 615
+      }
+    ],
+    "slug": "the-west-side-tennis-club-club"
+  },
+  {
+    "id": "club-vanderbilt",
+    "name": "Vanderbilt Tennis Club at Grand Central",
+    "borough": "Manhattan",
+    "location": "Grand Central Terminal, 4th Floor, 89 E 42nd St, New York, NY 10017",
+    "phone": "(212) 883-5805",
+    "courts": 1,
+    "courtsNote": "1 full court + 2 automated practice courts",
+    "indoorOutdoor": "indoor",
+    "surface": "hard",
+    "accessible": true,
+    "lat": 40.7527,
+    "lon": -73.9772,
+    "notes": "A regulation hard court hidden in plain sight on the 4th floor above the Main Concourse, plus two automated practice courts. Open to the public 6 a.m.–2 a.m. — arguably the most storied address in NYC tennis real estate.",
+    "access": "open to public (pay per hour)",
+    "website": "https://vanderbilttennisclub.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "Grand Central-42 St",
+        "routes": [
+          "4",
+          "5",
+          "6"
+        ],
+        "borough": "M",
+        "distanceM": 107
+      }
+    ],
+    "slug": "vanderbilt-tennis-club-at-grand-central-club",
+    "features": [
+      "The only tennis court inside Grand Central Terminal (4th floor)",
+      "Two automated practice-wall courts",
+      "Open 6 AM – 2 AM daily",
+      "No membership — hourly rental"
+    ],
+    "hours": "6:00 AM – 2:00 AM daily",
+    "detailSourceUrl": "https://vanderbilttennisclub.com"
+  },
+  {
+    "id": "club-yorkville",
+    "name": "Yorkville Tennis Club",
+    "borough": "Manhattan",
+    "location": "307 East 94th St, New York, NY 10128",
+    "phone": "(212) 427-6990",
+    "courts": 2,
+    "indoorOutdoor": "indoor",
+    "surface": "clay",
+    "accessible": false,
+    "lat": 40.7838,
+    "lon": -73.9503,
+    "notes": "Boutique two-court indoor red-clay club on the Upper East Side, sister club to Sutton East and Vanderbilt. No membership required for hourly court time, lessons, and clinics.",
+    "access": "open to public (pay per hour)",
+    "website": "https://www.yorkvilletennisclub.com",
+    "source": "manual",
+    "nearestSubway": [
+      {
+        "name": "96 St",
+        "routes": [
+          "6"
+        ],
+        "borough": "M",
+        "distanceM": 218
+      }
+    ],
+    "slug": "yorkville-tennis-club-club"
+  }
+]

@@ -1,0 +1,387 @@
+{
+  "_comment": "Per-venue enrichments keyed by slug. surfaceBreakdown = verified counts by surface. season = how the public gets access through the year. features = verified amenities/tech. All entries verified against sourceUrl or DPR feed notes during the build. The validator checks surface totals against the base court count.",
+  "sportime-at-randall-s-island-m104": {
+    "name": "SPORTIME Randall's Island / John McEnroe Tennis Academy",
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 15,
+        "detail": "Laykold"
+      },
+      {
+        "surface": "har-tru",
+        "count": 14,
+        "detail": "Har-Tru; 7 sub-irrigated Hydro-Q"
+      }
+    ],
+    "season": {
+      "summary": "Membership club with year-round access: 10 indoor hard courts in permanent conditioned buildings; 7 clay courts under a new year-round air structure; 12 more courts play outdoors April–November, all lighted for evening play.",
+      "periods": [
+        {
+          "label": "Year-round indoor",
+          "indoor": 10,
+          "surface": "hard",
+          "note": "Permanent conditioned buildings"
+        },
+        {
+          "label": "Year-round clay",
+          "indoor": 7,
+          "surface": "clay",
+          "note": "Conditioned air structure"
+        },
+        {
+          "label": "Outdoor season (Apr–Nov)",
+          "outdoor": 12,
+          "note": "All 12 lighted for evening play"
+        }
+      ],
+      "permitRequired": false,
+      "membershipRequired": "Yes for most programs; call for guest play options"
+    },
+    "features": [
+      "AI line calling on hard courts",
+      "12 lighted outdoor courts for evening play",
+      "3 padel courts",
+      "Climate-controlled permanent indoor buildings",
+      "Pro shop with 24-hour stringing",
+      "Cafe/bar",
+      "Locker rooms, lounges, event space",
+      "Home of the John McEnroe Tennis Academy"
+    ],
+    "hours": "Daily 6:00 AM – 11:00 PM",
+    "phone": "(212) 915-9330",
+    "sourceUrl": "https://www.sportimeny.com/nyc/about",
+    "isFlagship": true
+  },
+  "central-park-m010": {
+    "surfaceBreakdown": [
+      {
+        "surface": "fast-dry",
+        "count": 26,
+        "detail": "Har-Tru-style fast-dry clay courts, open 7 AM in season"
+      },
+      {
+        "surface": "hard",
+        "count": 4
+      }
+    ],
+    "season": {
+      "summary": "NYC Parks permit courts: 30 courts in one complex just inside the park's west boundary at 93rd–96th St — 26 fast-dry (Har-Tru-style clay) and 4 hard — open from the first Saturday in April to the Sunday before Thanksgiving, 7 AM to dusk. Online reservations available.",
+      "periods": [
+        {
+          "label": "Tennis season (Apr–Nov)",
+          "outdoor": 30,
+          "note": "Permit required; earliest opening in the system (7 AM)"
+        }
+      ],
+      "permitRequired": true
+    },
+    "features": [
+      "Online court reservations ($15/hr, up to 7 days ahead)",
+      "Attendant staff on site",
+      "Opens 7 AM — earliest in the parks system",
+      "Locker rentals for permit holders",
+      "Lessons offered"
+    ],
+    "sourceUrl": "https://www.nycgovparks.org/permits/tennis-permits"
+  },
+  "mccarren-tennis-center-b058": {
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 7,
+        "detail": "All 7 bubbled during the indoor season"
+      }
+    ],
+    "season": {
+      "summary": "Dual-mode city center: all 7 hard courts play under a bubble from the day after Columbus Day to April 27 (hourly rental, no permit); 6 open-air permit courts the rest of the year.",
+      "periods": [
+        {
+          "label": "Indoor season (day after Columbus Day – Apr 27)",
+          "indoor": 7,
+          "note": "Bubble; hourly rental"
+        },
+        {
+          "label": "Outdoor season (Apr 28 – Nov)",
+          "outdoor": 6,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "NYJTL"
+    },
+    "features": [
+      "Lessons and programs via NYJTL"
+    ],
+    "sourceUrl": "https://www.mccarrentennisnyc.com/"
+  },
+  "stadium-tennis-center-at-mill-pond-park-x344": {
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 16
+      }
+    ],
+    "season": {
+      "summary": "8 outdoor permit courts in season; in the indoor season 12 courts are bubbled (hourly rental) with 4 left open-air.",
+      "periods": [
+        {
+          "label": "Indoor season (day after Columbus Day – Apr 27)",
+          "indoor": 12,
+          "note": "Bubble; hourly rental"
+        },
+        {
+          "label": "Outdoor season",
+          "outdoor": 8,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal"
+    },
+    "features": [
+      "Lessons offered",
+      "Stadium court hosting USTA Pro Circuit events"
+    ],
+    "sourceUrl": "https://www.stadiumtennisnyc.com/"
+  },
+  "prospect-park-tennis-center-b073": {
+    "surfaceBreakdown": [
+      {
+        "surface": "clay",
+        "count": 11,
+        "detail": "Har-Tru"
+      }
+    ],
+    "season": {
+      "summary": "11 Har-Tru clay courts — all 11 bubble Oct 23–May 6 (hourly rental, no permit); 8 open-air permit courts in season.",
+      "periods": [
+        {
+          "label": "Indoor season (Oct 23 – May 6)",
+          "indoor": 11,
+          "note": "Bubble; hourly rental"
+        },
+        {
+          "label": "Outdoor season",
+          "outdoor": 8,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "Prospect Park Alliance"
+    },
+    "features": [
+      "Lessons offered",
+      "Run by the Prospect Park Alliance"
+    ],
+    "sourceUrl": "https://www.prospectpark.org/visit-the-park/places-to-go/tennis-center/"
+  },
+  "sutton-tennis-at-queensboro-oval-m070": {
+    "name": "Sutton East Tennis at Queensboro Oval",
+    "surfaceBreakdown": [
+      {
+        "surface": "clay",
+        "count": 8,
+        "detail": "Red clay under the Queensboro Bridge"
+      }
+    ],
+    "season": {
+      "summary": "Permit play on 6 of the 8 clay courts from April 14 to September 14; Sutton East Tennis Club operates the site the rest of the year as a pay-per-play club.",
+      "periods": [
+        {
+          "label": "Permit season (Apr 14 – Sep 14)",
+          "outdoor": 6,
+          "note": "NYC Parks permit required"
+        },
+        {
+          "label": "Off-season",
+          "note": "Operated by Sutton East — hourly rental, no permit needed"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "Sutton East Tennis Club"
+    },
+    "features": [
+      "Rare public clay in Manhattan",
+      "No membership required — hourly court time, clinics, private lessons",
+      "Shop and stringing on site",
+      "Operated by Sutton East Tennis Club"
+    ],
+    "sourceUrl": "https://www.suttoneasttennis.com"
+  },
+  "cary-leeds-tennis-center-at-crotona-park-x010": {
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 22,
+        "detail": "12 outdoor + 10 under the bubble"
+      }
+    ],
+    "season": {
+      "summary": "NYJTL's flagship public center: 22 courts — 10 bubbled for winter play (rental/programs); 15 outdoor courts for permit holders in season.",
+      "periods": [
+        {
+          "label": "Indoor season",
+          "indoor": 10,
+          "note": "Bubble; rental and programs"
+        },
+        {
+          "label": "Outdoor season",
+          "outdoor": 15,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "NYJTL"
+    },
+    "features": [
+      "NYJTL flagship public tennis center",
+      "Lessons and community programs",
+      "Stadium seating court"
+    ],
+    "sourceUrl": "https://www.nyjtl.org/caryleeds/"
+  },
+  "cunningham-tennis-center-q021": {
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 20
+      }
+    ],
+    "season": {
+      "summary": "10 bubbled courts in the indoor season (hourly rental); 15 outdoor permit courts in season.",
+      "periods": [
+        {
+          "label": "Indoor season (day after Columbus Day – Apr 27)",
+          "indoor": 10,
+          "note": "Bubble; hourly rental"
+        },
+        {
+          "label": "Outdoor season",
+          "outdoor": 15,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "Cunningham Tennis"
+    },
+    "features": [
+      "Lessons offered",
+      "Operated by Cunningham Tennis"
+    ],
+    "sourceUrl": "https://cunninghamtennis.com/"
+  },
+  "commonpoint-queens-tennis-and-athletic-center-at-alley-pond-q001a": {
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 16
+      }
+    ],
+    "season": {
+      "summary": "Commonpoint Queens operates 16 hard courts: 11 bubbled October–April (hourly rental); 11 outdoor permit courts May–September.",
+      "periods": [
+        {
+          "label": "Indoor season (Oct–Apr)",
+          "indoor": 11,
+          "note": "Bubble; hourly rental"
+        },
+        {
+          "label": "Outdoor season (May–Sep)",
+          "outdoor": 11,
+          "note": "NYC Parks permit required"
+        }
+      ],
+      "permitRequired": "seasonal",
+      "operator": "Commonpoint Queens"
+    },
+    "features": [
+      "Lessons offered",
+      "Operated by Commonpoint Queens"
+    ],
+    "sourceUrl": "https://www.commonpointqueens.org/hours-locations/tennis/"
+  },
+  "greenbelt-recreation-center-r129": {
+    "indoorCourts": 2,
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 2,
+        "detail": "Inside the Greenbelt Recreation Center"
+      }
+    ],
+    "season": {
+      "summary": "2 indoor courts inside the Greenbelt Recreation Center — the only indoor public courts in Staten Island. NYC Parks lists the site as outdoor in its feed; treat hours and access via the Rec Center.",
+      "periods": [
+        {
+          "label": "Year-round indoor",
+          "indoor": 2
+        }
+      ],
+      "permitRequired": false
+    },
+    "features": [
+      "Only indoor public courts in Staten Island",
+      "Inside the Greenbelt Recreation Center"
+    ],
+    "sourceUrl": "https://www.nycgovparks.org/parks/greenbelt"
+  },
+  "highland-park-lower-playground-q020": {
+    "youthCourts": 8,
+    "features": [
+      "10 full courts plus 8 36-foot youth courts"
+    ],
+    "sourceUrl": "https://www.nycgovparks.org/parks/highland-park"
+  },
+  "vanderbilt-tennis-club-at-grand-central-club": {
+    "features": [
+      "The only tennis court inside Grand Central Terminal (4th floor)",
+      "Two automated practice-wall courts",
+      "Open 6 AM – 2 AM daily",
+      "No membership — hourly rental"
+    ],
+    "hours": "6:00 AM – 2:00 AM daily",
+    "sourceUrl": "https://vanderbilttennisclub.com"
+  },
+  "usta-billie-jean-king-national-tennis-center-club": {
+    "surfaceBreakdown": [
+      {
+        "surface": "hard",
+        "count": 22,
+        "detail": "Outdoor Laykold field courts — the US Open surface"
+      },
+      {
+        "surface": "hard",
+        "count": 12,
+        "detail": "Indoor courts, year-round"
+      }
+    ],
+    "surfaceBreakdownNote": "Plus 4 stadium courts; counts overlap with the 22 outdoor courts (stadium courts are part of the field-court total). The 22+12=34 sum intentionally exceeds the 30 headline count because the USTA counts them separately.",
+    "breakdownSumsExceedTotal": true,
+    "season": {
+      "summary": "The US Open complex, open to the public: 22 outdoor Laykold field courts bookable by the hour in season; 12 indoor courts available year-round.",
+      "periods": [
+        {
+          "label": "Outdoor season (spring–fall)",
+          "outdoor": 22,
+          "note": "Field courts bookable by the hour"
+        },
+        {
+          "label": "Year-round indoor",
+          "indoor": 12,
+          "note": "Bookable with punch card or membership"
+        }
+      ],
+      "permitRequired": false,
+      "membershipRequired": "None — hourly court time; punch card or membership optional"
+    },
+    "features": [
+      "US Open stadium complex: Arthur Ashe, Louis Armstrong, Grandstand",
+      "Play on the same Laykold surface as the US Open",
+      "Field courts bookable by the hour",
+      "Public indoor courts year-round"
+    ],
+    "hours": "Varies; indoor center open year-round",
+    "sourceUrl": "https://www.ntc.usta.com",
+    "isFlagship": true
+  }
+}
