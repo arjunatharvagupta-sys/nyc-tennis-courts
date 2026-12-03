@@ -35,13 +35,13 @@ npm run build && npm start
 | [NYC Parks DPR Tennis feed](https://data.cityofnewyork.us/Recreation/Directory-of-Tennis-Courts/dies-sqgi) | 77 park venues: courts, surface, indoor/outdoor, accessibility, notes, coordinates |
 | [MTA Subway Stations](https://data.ny.gov/Transportation/MTA-Subway-Stations/39hk-dx4f) | 496 stations for nearest-subway computation |
 | Manual curation | 7 verified private clubs (USTA NTC, Manhattan Plaza, Roosevelt Island, New York TC, West Side TC, Vanderbilt, Yorkville) |
-| `data/enrichments.json` | Deep per-venue detail for 15 marquee venues, verified from official sources |
+| `data/enrichments.json` | Deep per-venue detail for 13 marquee venues, verified from official sources |
 
 ```bash
 npm run refresh   # re-fetch parks + subway data, apply overrides, rebuild, validate
 ```
 
-Pipeline: `fetch-tennis` (clean HTML, fix data bugs, geocode via Nominatim + cache) → `fetch-subway` → `apply-coordinate-overrides` (17 hand-verified locations) → `compute-nearest-subway` → `build-data` (merge + disambiguate duplicate park rows + join enrichments) → `validate-data` (**integrity gate: fails the build on bad coordinates, duplicate slugs/IDs, invalid counts, leftover HTML, or enrichments whose surface counts don't sum to the venue total**).
+Pipeline: `fetch-tennis` (clean HTML, fix data bugs, geocode via Nominatim + cache) → `fetch-subway` → `apply-coordinate-overrides` (16 hand-verified coordinates across 15 venues) → `compute-nearest-subway` → `build-data` (merge + disambiguate duplicate park rows + join enrichments) → `validate-data` (**integrity gate: fails the build on bad coordinates, duplicate slugs/IDs, invalid counts, leftover HTML, or enrichments whose surface counts don't sum to the venue total**).
 
 ### Venue enrichments
 
@@ -60,7 +60,7 @@ Output: `data/courts.json` (committed, so the app builds without network access)
 
 - One DPR row ships a positive longitude (Commonpoint Queens) — corrected
 - Duplicate park rows (Central Park, Van Cortlandt, Kissena, Riverside) get disambiguated slugs like `central-park-m010-26`
-- 17 venues whose DPR "Location" strings were too vague for geocoding use hand-verified coordinates
+- 15 venues whose DPR "Location" strings were too vague for geocoding use hand-verified coordinates
 
 ## Tech
 
