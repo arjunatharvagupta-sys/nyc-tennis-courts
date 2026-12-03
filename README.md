@@ -32,7 +32,7 @@ npm run build && npm start
 
 | Source | What it provides |
 |---|---|
-| [NYC Parks DPR Tennis feed](https://data.cityofnewyork.us/Recreation/Directory-of-Tennis-Courts/dies-sqgi) | 77 park venues: courts, surface, indoor/outdoor, accessibility, notes, coordinates |
+| [NYC Parks DPR Tennis feed](https://data.cityofnewyork.us/Recreation/Directory-of-Tennis-Courts/dies-sqgi) | 78 park rows: courts, surface, indoor/outdoor, accessibility, notes, coordinates (one duplicate pair merges to 77 venues) |
 | [MTA Subway Stations](https://data.ny.gov/Transportation/MTA-Subway-Stations/39hk-dx4f) | 496 stations for nearest-subway computation |
 | Manual curation | 7 verified private clubs (USTA NTC, Manhattan Plaza, Roosevelt Island, New York TC, West Side TC, Vanderbilt, Yorkville) |
 | `data/enrichments.json` | Deep per-venue detail for 13 marquee venues, verified from official sources |
